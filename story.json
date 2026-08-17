@@ -1,0 +1,41 @@
+{
+  "title": "Unbothered Cat Catastrophe",
+  "scenes": [
+    {
+      "id": 1,
+      "caption": "When the bowl decides to go rogue.",
+      "mood_keyword": "cat deadpan stare",
+      "duration_ms": 2500
+    },
+    {
+      "id": 2,
+      "caption": "Just another puddle on the floor.",
+      "mood_keyword": "cat nonchalant stride",
+      "duration_ms": 2200
+    },
+    {
+      "id": 3,
+      "caption": "Nature's confetti, no big deal.",
+      "mood_keyword": "cat indifferent gaze",
+      "duration_ms": 2600
+    },
+    {
+      "id": 4,
+      "caption": "Shattered? It's just a new d\u00e9cor.",
+      "mood_keyword": "cat casual sit",
+      "duration_ms": 2400
+    },
+    {
+      "id": 5,
+      "caption": "Alarm? Must be the humans' drama.",
+      "mood_keyword": "cat flick ear",
+      "duration_ms": 2800
+    },
+    {
+      "id": 6,
+      "caption": "Deadpan exit, world intact. I survived the apocalypse.",
+      "mood_keyword": "cat swagger walk",
+      "duration_ms": 3000
+    }
+  ]
+}

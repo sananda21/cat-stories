@@ -1,0 +1,47 @@
+{
+  "title": "Unbothered Cat Catastrophe",
+  "scenes": [
+    {
+      "id": 1,
+      "caption": "When the bowl decides to go rogue.",
+      "duration_ms": 2500,
+      "src": "assets/gifs/scene_1.gif",
+      "source_credit": "https://giphy.com/gifs/cat-concerned-blank-m22Lj3VfcwDNvqc2Rd"
+    },
+    {
+      "id": 2,
+      "caption": "Just another puddle on the floor.",
+      "duration_ms": 2200,
+      "src": "assets/gifs/scene_2.gif",
+      "source_credit": "https://giphy.com/gifs/orange-cat-cool-chill-19cjmkvaLcPSokKgX2"
+    },
+    {
+      "id": 3,
+      "caption": "Nature's confetti, no big deal.",
+      "duration_ms": 2600,
+      "src": "assets/gifs/scene_3.gif",
+      "source_credit": "https://giphy.com/gifs/cute-cat-judging-you-indifferent-fYfZtkIPRBP6zpn4IC"
+    },
+    {
+      "id": 4,
+      "caption": "Shattered? It's just a new d\u00e9cor.",
+      "duration_ms": 2400,
+      "src": "assets/gifs/scene_4.gif",
+      "source_credit": "https://giphy.com/gifs/RespectiveCollective-cute-cat-sitting-bubucatcar-x3Y2FMbk7BLW5n0dtE"
+    },
+    {
+      "id": 5,
+      "caption": "Alarm? Must be the humans' drama.",
+      "duration_ms": 2800,
+      "src": "assets/gifs/scene_5.gif",
+      "source_credit": "https://giphy.com/gifs/cat-cats-annoyed-jreRgQrkwuXjvJXOd6"
+    },
+    {
+      "id": 6,
+      "caption": "Deadpan exit, world intact. I survived the apocalypse.",
+      "duration_ms": 3000,
+      "src": "assets/gifs/scene_6.gif",
+      "source_credit": "https://giphy.com/gifs/cat-walk-box-2zlSwREmLmiQw"
+    }
+  ]
+}
