@@ -1,0 +1,47 @@
+{
+  "title": "Whisker Wonder: The Accidental Hero",
+  "scenes": [
+    {
+      "id": 1,
+      "caption": "Found a cape in the dryer, now it's a hero?",
+      "duration_ms": 2400,
+      "src": "assets/stories/whisker-wonder-the-accidental-hero/scene_1.gif",
+      "source_credit": "https://giphy.com/gifs/surprise-curiosity-thenseven-ffOGmU3KipKPWY9MLW"
+    },
+    {
+      "id": 2,
+      "caption": "A clumsy tumble saves the jewelry store.",
+      "duration_ms": 2600,
+      "src": "assets/stories/whisker-wonder-the-accidental-hero/scene_2.gif",
+      "source_credit": "https://giphy.com/gifs/rebekahkhuber-cat-rolling-4LTGEdPBPjA10eKu1Dby"
+    },
+    {
+      "id": 3,
+      "caption": "Meow that echoes like a battle cry.",
+      "duration_ms": 2100,
+      "src": "assets/stories/whisker-wonder-the-accidental-hero/scene_3.gif",
+      "source_credit": "https://giphy.com/gifs/catty-imazz-boniii-h6d7XD7QXuY753M2nB"
+    },
+    {
+      "id": 4,
+      "caption": "Rides a bike like a pro, no training needed.",
+      "duration_ms": 3000,
+      "src": "assets/stories/whisker-wonder-the-accidental-hero/scene_4.gif",
+      "source_credit": "https://giphy.com/gifs/cat-roomba-ride-h6AMD4GXFxO2k"
+    },
+    {
+      "id": 5,
+      "caption": "Laser beam becomes makeshift grappling hook.",
+      "duration_ms": 2300,
+      "src": "assets/stories/whisker-wonder-the-accidental-hero/scene_5.gif",
+      "source_credit": "https://giphy.com/gifs/cat-laser-alx-aRjH97A7rK74c"
+    },
+    {
+      "id": 6,
+      "caption": "Back to nap time, cape folded.",
+      "duration_ms": 2500,
+      "src": "assets/stories/whisker-wonder-the-accidental-hero/scene_6.gif",
+      "source_credit": "https://giphy.com/gifs/nap-GxQABXQhII7cY"
+    }
+  ]
+}

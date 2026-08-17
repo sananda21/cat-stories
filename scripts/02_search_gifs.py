@@ -12,10 +12,12 @@ result, and only decide what to actually DO with it in a later step.
 Run it with:
     python 02_search_gifs.py
 
-Requires story.json to already exist (run 01_plan_story.py first).
+Requires 01_plan_story.py to have run first — it reads .current_story (a
+one-line pointer file) to find which assets/stories/<slug>/ folder to read
+story.json from and write candidates.json into.
 
 Output:
-    candidates.json   <-- open this and look at what Giphy returned!
+    assets/stories/<slug>/candidates.json   <-- open this and look at what Giphy returned!
 """
 
 import os
@@ -25,6 +27,9 @@ import requests
 from dotenv import load_dotenv
 
 load_dotenv()
+
+ROOT = os.path.join(os.path.dirname(__file__), "..")
+CURRENT_STORY_POINTER = os.path.join(ROOT, ".current_story")
 
 GIPHY_API_KEY = os.environ.get("GIPHY_API_KEY")
 GIPHY_SEARCH_URL = "https://api.giphy.com/v1/gifs/search"
@@ -95,7 +100,14 @@ if __name__ == "__main__":
         print('  export GIPHY_API_KEY="your-key-here"')
         raise SystemExit(1)
 
-    story_path = os.path.join(os.path.dirname(__file__), "..", "story.json")
+    if not os.path.exists(CURRENT_STORY_POINTER):
+        print("No current story found. Run 01_plan_story.py first.")
+        raise SystemExit(1)
+    with open(CURRENT_STORY_POINTER) as f:
+        slug = f.read().strip()
+
+    story_dir = os.path.join(ROOT, "assets", "stories", slug)
+    story_path = os.path.join(story_dir, "story.json")
     with open(story_path) as f:
         story = json.load(f)
 
@@ -115,7 +127,7 @@ if __name__ == "__main__":
             "candidates": candidates,
         })
 
-    out_path = os.path.join(os.path.dirname(__file__), "..", "candidates.json")
+    out_path = os.path.join(story_dir, "candidates.json")
     with open(out_path, "w") as f:
         json.dump(results, f, indent=2)
 

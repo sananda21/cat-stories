@@ -16,11 +16,21 @@ does the finding, this step just adds judgment on top of what it found.
 Run it with:
     python 03_download_gifs.py
 
-Requires candidates.json to already exist (run 02_search_gifs.py first).
+Requires 02_search_gifs.py to have run first — it reads .current_story to
+find which assets/stories/<slug>/ folder to read candidates.json from and
+save gifs + manifest.json into. Every gif and every story's manifest lives
+in that one self-contained folder, permanently — nothing here ever gets
+overwritten by a later run, since each story gets a folder the moment
+01_plan_story.py creates its title.
+
+After saving, this also rebuilds assets/stories/index.json — the list
+stories.html reads to know which stories exist and let the "Next Story"
+button cycle between them.
 
 Output:
-    assets/gifs/scene_1.gif, scene_2.gif, ...
-    manifest.json   <-- what stories.html actually reads
+    assets/stories/<slug>/scene_1.gif, scene_2.gif, ...
+    assets/stories/<slug>/manifest.json
+    assets/stories/index.json   <-- what stories.html reads to list all stories
 """
 
 import os
@@ -31,7 +41,9 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-ASSETS_DIR = os.path.join(os.path.dirname(__file__), "..", "assets", "gifs")
+ROOT = os.path.join(os.path.dirname(__file__), "..")
+CURRENT_STORY_POINTER = os.path.join(ROOT, ".current_story")
+STORIES_DIR = os.path.join(ROOT, "assets", "stories")
 
 GROQ_ENDPOINT = "https://api.groq.com/openai/v1/chat/completions"
 MODEL = "openai/gpt-oss-120b"
@@ -149,10 +161,39 @@ def download_gif(url: str, dest_path: str) -> None:
             f.write(chunk)
 
 
-if __name__ == "__main__":
-    os.makedirs(ASSETS_DIR, exist_ok=True)
+def rebuild_stories_index(slug: str, title: str) -> None:
+    """Scans assets/stories/ for every folder with a manifest.json and writes
+    assets/stories/index.json — the list stories.html loads to know which
+    stories exist. New stories are appended in creation order (not
+    re-sorted), so "Next Story" cycles chronologically and wraps around."""
+    index_path = os.path.join(STORIES_DIR, "index.json")
+    entries = []
+    if os.path.exists(index_path):
+        with open(index_path) as f:
+            entries = json.load(f)
 
-    candidates_path = os.path.join(os.path.dirname(__file__), "..", "candidates.json")
+    if not any(e["slug"] == slug for e in entries):
+        entries.append({"slug": slug, "title": title})
+    else:
+        for e in entries:
+            if e["slug"] == slug:
+                e["title"] = title
+
+    with open(index_path, "w") as f:
+        json.dump(entries, f, indent=2)
+    print(f"\nassets/stories/index.json now lists {len(entries)} stor{'y' if len(entries) == 1 else 'ies'}.")
+
+
+if __name__ == "__main__":
+    if not os.path.exists(CURRENT_STORY_POINTER):
+        print("No current story found. Run 01_plan_story.py first.")
+        raise SystemExit(1)
+    with open(CURRENT_STORY_POINTER) as f:
+        slug = f.read().strip()
+
+    story_dir = os.path.join(STORIES_DIR, slug)
+
+    candidates_path = os.path.join(story_dir, "candidates.json")
     with open(candidates_path) as f:
         data = json.load(f)
 
@@ -168,24 +209,26 @@ if __name__ == "__main__":
             continue
 
         filename = f"scene_{scene['id']}.gif"
-        dest_path = os.path.join(ASSETS_DIR, filename)
+        dest_path = os.path.join(story_dir, filename)
 
         print(f"Scene {scene['id']}: downloading {chosen['title'] or chosen['id']!r} ...")
         download_gif(chosen["url"], dest_path)
-        print(f"  -> saved to assets/gifs/{filename}")
+        print(f"  -> saved to assets/stories/{slug}/{filename}")
 
         manifest["scenes"].append({
             "id": scene["id"],
             "caption": scene["caption"],
             "duration_ms": scene["duration_ms"],
-            "src": f"assets/gifs/{filename}",   # relative path stories.html will use
+            "src": f"assets/stories/{slug}/{filename}",   # relative path stories.html will use
             "source_credit": chosen.get("giphy_page"),
         })
 
-    out_path = os.path.join(os.path.dirname(__file__), "..", "manifest.json")
+    out_path = os.path.join(story_dir, "manifest.json")
     with open(out_path, "w") as f:
         json.dump(manifest, f, indent=2)
 
-    print(f"\nDone. {len(manifest['scenes'])} gifs downloaded to assets/gifs/")
+    print(f"\nDone. {len(manifest['scenes'])} gifs downloaded to assets/stories/{slug}/")
     print(f"manifest.json written to {os.path.abspath(out_path)}")
-    print("This manifest is what stories.html reads — no more API calls needed after this.")
+
+    rebuild_stories_index(slug, manifest["title"])
+    print("stories.html reads assets/stories/index.json — no more API calls needed after this.")

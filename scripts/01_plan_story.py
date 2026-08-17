@@ -13,66 +13,27 @@ this is the actual anatomy of an API call.
 Run it with:
     python 01_plan_story.py "cats assemble for an epic mission"
 
-Before generating anything, this also archives whatever story is currently
-live at the root (if any) into assets/stories/<slugified-title>/ — so running
-the pipeline again for a new day's theme no longer overwrites yesterday's
-gifs. See archive_previous_story() below.
+Every story gets its own folder — assets/stories/<slugified-title>/ — created
+right here in step 1, so nothing from a previous day's story ever gets
+overwritten by a new run. Steps 2 and 3 find out which folder to use by
+reading .current_story, a one-line pointer file this script writes.
 
 Output:
-    story.json  <-- open this and read it after running!
+    assets/stories/<slug>/story.json  <-- open this and read it after running!
 """
 
 import sys
 import os
 import re
 import json
-import shutil
 import requests
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
+CURRENT_STORY_POINTER = os.path.join(ROOT, ".current_story")
 
 
-def archive_previous_story():
-    """If a story from a previous day's run is still sitting at the root
-    (story.json/candidates.json/manifest.json + assets/gifs/*.gif), move it
-    into assets/stories/<slugified-title>/ before this run overwrites those
-    same filenames. Running the pipeline used to silently destroy the last
-    story's gifs — this makes each day's story keep its own folder instead."""
-    manifest_path = os.path.join(ROOT, "manifest.json")
-    if not os.path.exists(manifest_path):
-        return  # nothing from a previous run to archive
-
-    with open(manifest_path) as f:
-        old_title = json.load(f).get("title", "story")
-    slug = re.sub(r"[^a-z0-9]+", "-", old_title.lower()).strip("-") or "story"
-
-    archive_dir = os.path.join(ROOT, "assets", "stories", slug)
-    os.makedirs(archive_dir, exist_ok=True)
-
-    for name in ("story.json", "candidates.json", "manifest.json"):
-        src = os.path.join(ROOT, name)
-        if os.path.exists(src):
-            shutil.move(src, os.path.join(archive_dir, name))
-
-    gifs_dir = os.path.join(ROOT, "assets", "gifs")
-    if os.path.isdir(gifs_dir):
-        for fname in os.listdir(gifs_dir):
-            if fname.endswith(".gif"):
-                shutil.move(os.path.join(gifs_dir, fname), os.path.join(archive_dir, fname))
-
-    # fix up the archived manifest's image paths so they still resolve
-    # from their new home instead of pointing back at assets/gifs/
-    archived_manifest_path = os.path.join(archive_dir, "manifest.json")
-    if os.path.exists(archived_manifest_path):
-        with open(archived_manifest_path) as f:
-            archived_manifest = json.load(f)
-        for scene in archived_manifest.get("scenes", []):
-            fname = os.path.basename(scene["src"])
-            scene["src"] = f"assets/stories/{slug}/{fname}"
-        with open(archived_manifest_path, "w") as f:
-            json.dump(archived_manifest, f, indent=2)
-
-    print(f"Archived previous story {old_title!r} -> assets/stories/{slug}/\n")
+def slugify(title: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-") or "story"
 
 # ---------------------------------------------------------------------------
 # THE ENDPOINT: the address of the specific "resource" we're asking for.
@@ -190,13 +151,18 @@ if __name__ == "__main__":
 
     theme = sys.argv[1]
 
-    archive_previous_story()
-
     print(f"Calling Groq to plan a story about: {theme!r}\n")
 
     story = plan_story(theme)
+    slug = slugify(story["title"])
 
-    out_path = os.path.join(ROOT, "story.json")
+    story_dir = os.path.join(ROOT, "assets", "stories", slug)
+    os.makedirs(story_dir, exist_ok=True)
+
+    with open(CURRENT_STORY_POINTER, "w") as f:
+        f.write(slug)
+
+    out_path = os.path.join(story_dir, "story.json")
     with open(out_path, "w") as f:
         json.dump(story, f, indent=2)
 

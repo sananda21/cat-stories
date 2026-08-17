@@ -1,0 +1,821 @@
+{
+  "title": "Whisker Wonder: The Accidental Hero",
+  "scenes": [
+    {
+      "id": 1,
+      "caption": "Found a cape in the dryer, now it's a hero?",
+      "duration_ms": 2400,
+      "mood_keyword": "cat confused",
+      "candidates": [
+        {
+          "id": "pY8jLmZw0ElqvVeRH4",
+          "title": "Lemme Think GIF",
+          "rating": "g",
+          "url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllOWE5OGhhNTJ1ODlpZTQwcWt4NzN4N2N1c2VsMXlzZ2tqZGtsazZhNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/pY8jLmZw0ElqvVeRH4/giphy.gif",
+          "preview_url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllOWE5OGhhNTJ1ODlpZTQwcWt4NzN4N2N1c2VsMXlzZ2tqZGtsazZhNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/pY8jLmZw0ElqvVeRH4/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/cats-memes-funny-cat-pY8jLmZw0ElqvVeRH4"
+        },
+        {
+          "id": "v4YXtWE6EOhiP8zN1S",
+          "title": "Let Me Think What GIF",
+          "rating": "g",
+          "url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllOWE5OGhhNTJ1ODlpZTQwcWt4NzN4N2N1c2VsMXlzZ2tqZGtsazZhNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/v4YXtWE6EOhiP8zN1S/giphy.gif",
+          "preview_url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllOWE5OGhhNTJ1ODlpZTQwcWt4NzN4N2N1c2VsMXlzZ2tqZGtsazZhNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/v4YXtWE6EOhiP8zN1S/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/cat-loading-v4YXtWE6EOhiP8zN1S"
+        },
+        {
+          "id": "qZgHBlenHa1zKqy6Zn",
+          "title": "Cat Confuse GIF by Rizal Althur",
+          "rating": "g",
+          "url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllOWE5OGhhNTJ1ODlpZTQwcWt4NzN4N2N1c2VsMXlzZ2tqZGtsazZhNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/qZgHBlenHa1zKqy6Zn/giphy.gif",
+          "preview_url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllOWE5OGhhNTJ1ODlpZTQwcWt4NzN4N2N1c2VsMXlzZ2tqZGtsazZhNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/qZgHBlenHa1zKqy6Zn/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/cat-face-cats-qZgHBlenHa1zKqy6Zn"
+        },
+        {
+          "id": "ffOGmU3KipKPWY9MLW",
+          "title": "Confused Cat GIF",
+          "rating": "g",
+          "url": "https://media4.giphy.com/media/v1.Y2lkPTBiOTNiZDllOWE5OGhhNTJ1ODlpZTQwcWt4NzN4N2N1c2VsMXlzZ2tqZGtsazZhNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ffOGmU3KipKPWY9MLW/giphy.gif",
+          "preview_url": "https://media4.giphy.com/media/v1.Y2lkPTBiOTNiZDllOWE5OGhhNTJ1ODlpZTQwcWt4NzN4N2N1c2VsMXlzZ2tqZGtsazZhNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ffOGmU3KipKPWY9MLW/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/surprise-curiosity-thenseven-ffOGmU3KipKPWY9MLW"
+        },
+        {
+          "id": "xqWscFVVGtd6G0Iucb",
+          "title": "Confused Cat GIF",
+          "rating": "g",
+          "url": "https://media4.giphy.com/media/v1.Y2lkPTBiOTNiZDllOWE5OGhhNTJ1ODlpZTQwcWt4NzN4N2N1c2VsMXlzZ2tqZGtsazZhNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xqWscFVVGtd6G0Iucb/giphy.gif",
+          "preview_url": "https://media4.giphy.com/media/v1.Y2lkPTBiOTNiZDllOWE5OGhhNTJ1ODlpZTQwcWt4NzN4N2N1c2VsMXlzZ2tqZGtsazZhNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xqWscFVVGtd6G0Iucb/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/business-agree-agreed-xqWscFVVGtd6G0Iucb"
+        },
+        {
+          "id": "FaFu1s2hO1xYHdpk6N",
+          "title": "Confused Too Much GIF by Bichi Mao",
+          "rating": "g",
+          "url": "https://media0.giphy.com/media/v1.Y2lkPTBiOTNiZDllOWE5OGhhNTJ1ODlpZTQwcWt4NzN4N2N1c2VsMXlzZ2tqZGtsazZhNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/FaFu1s2hO1xYHdpk6N/giphy.gif",
+          "preview_url": "https://media0.giphy.com/media/v1.Y2lkPTBiOTNiZDllOWE5OGhhNTJ1ODlpZTQwcWt4NzN4N2N1c2VsMXlzZ2tqZGtsazZhNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/FaFu1s2hO1xYHdpk6N/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/BichiMao-bichimao-cutecats-bichi-mao-FaFu1s2hO1xYHdpk6N"
+        },
+        {
+          "id": "RsRIvEium8BndfroZS",
+          "title": "Confused Math GIF",
+          "rating": "g",
+          "url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllOWE5OGhhNTJ1ODlpZTQwcWt4NzN4N2N1c2VsMXlzZ2tqZGtsazZhNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/RsRIvEium8BndfroZS/giphy.gif",
+          "preview_url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllOWE5OGhhNTJ1ODlpZTQwcWt4NzN4N2N1c2VsMXlzZ2tqZGtsazZhNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/RsRIvEium8BndfroZS/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/confused-trigonometry-gravy-boy-RsRIvEium8BndfroZS"
+        },
+        {
+          "id": "SlQaRzPiFv7EjNd54k",
+          "title": "Cat What GIF",
+          "rating": "g",
+          "url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllOWE5OGhhNTJ1ODlpZTQwcWt4NzN4N2N1c2VsMXlzZ2tqZGtsazZhNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/SlQaRzPiFv7EjNd54k/giphy.gif",
+          "preview_url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllOWE5OGhhNTJ1ODlpZTQwcWt4NzN4N2N1c2VsMXlzZ2tqZGtsazZhNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/SlQaRzPiFv7EjNd54k/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/cat-confused-2banana1-SlQaRzPiFv7EjNd54k"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "caption": "A clumsy tumble saves the jewelry store.",
+      "duration_ms": 2600,
+      "mood_keyword": "cat tumbling",
+      "candidates": [
+        {
+          "id": "h5XMpdIhues36",
+          "title": "Cat Falls Over GIF",
+          "rating": "g",
+          "url": "https://media4.giphy.com/media/v1.Y2lkPTBiOTNiZDllbWc4ZGN0enJhYjBrb2N4MTYxbjNiY2RrOHc3OGpvbXRieWp0NmlndiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/h5XMpdIhues36/giphy.gif",
+          "preview_url": "https://media4.giphy.com/media/v1.Y2lkPTBiOTNiZDllbWc4ZGN0enJhYjBrb2N4MTYxbjNiY2RrOHc3OGpvbXRieWp0NmlndiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/h5XMpdIhues36/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/cat-funny-h5XMpdIhues36"
+        },
+        {
+          "id": "xl2lV5jtwr3hUZKQnt",
+          "title": "all good thumbs up GIF by PBS KIDS",
+          "rating": "g",
+          "url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllbWc4ZGN0enJhYjBrb2N4MTYxbjNiY2RrOHc3OGpvbXRieWp0NmlndiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xl2lV5jtwr3hUZKQnt/giphy.gif",
+          "preview_url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllbWc4ZGN0enJhYjBrb2N4MTYxbjNiY2RrOHc3OGpvbXRieWp0NmlndiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xl2lV5jtwr3hUZKQnt/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/pbskids-dog-thumbs-up-xl2lV5jtwr3hUZKQnt"
+        },
+        {
+          "id": "yZ4Q2EId985fJpeIXl",
+          "title": "Knock Christmas Tree GIF by Petsure UK",
+          "rating": "g",
+          "url": "https://media0.giphy.com/media/v1.Y2lkPTBiOTNiZDllbWc4ZGN0enJhYjBrb2N4MTYxbjNiY2RrOHc3OGpvbXRieWp0NmlndiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/yZ4Q2EId985fJpeIXl/giphy.gif",
+          "preview_url": "https://media0.giphy.com/media/v1.Y2lkPTBiOTNiZDllbWc4ZGN0enJhYjBrb2N4MTYxbjNiY2RrOHc3OGpvbXRieWp0NmlndiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/yZ4Q2EId985fJpeIXl/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/petsureuk-petsure-bepetsure-staysure-yZ4Q2EId985fJpeIXl"
+        },
+        {
+          "id": "IvqDdhsKnYqI2TLZKl",
+          "title": "Cat Fail GIF by Treehouse Direct",
+          "rating": "g",
+          "url": "https://media4.giphy.com/media/v1.Y2lkPTBiOTNiZDllbWc4ZGN0enJhYjBrb2N4MTYxbjNiY2RrOHc3OGpvbXRieWp0NmlndiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/IvqDdhsKnYqI2TLZKl/giphy.gif",
+          "preview_url": "https://media4.giphy.com/media/v1.Y2lkPTBiOTNiZDllbWc4ZGN0enJhYjBrb2N4MTYxbjNiY2RrOHc3OGpvbXRieWp0NmlndiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/IvqDdhsKnYqI2TLZKl/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/TreehouseDirect-agent-binky-IvqDdhsKnYqI2TLZKl"
+        },
+        {
+          "id": "dXJya1T8rI8Cs",
+          "title": "cat falling over GIF",
+          "rating": "g",
+          "url": "https://media4.giphy.com/media/v1.Y2lkPTBiOTNiZDllbWc4ZGN0enJhYjBrb2N4MTYxbjNiY2RrOHc3OGpvbXRieWp0NmlndiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/dXJya1T8rI8Cs/giphy.gif",
+          "preview_url": "https://media4.giphy.com/media/v1.Y2lkPTBiOTNiZDllbWc4ZGN0enJhYjBrb2N4MTYxbjNiY2RrOHc3OGpvbXRieWp0NmlndiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/dXJya1T8rI8Cs/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/bee-dXJya1T8rI8Cs"
+        },
+        {
+          "id": "OwrFzTXffDOaQuOFkX",
+          "title": "Cat Fall Over GIF",
+          "rating": "g",
+          "url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllbWc4ZGN0enJhYjBrb2N4MTYxbjNiY2RrOHc3OGpvbXRieWp0NmlndiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/OwrFzTXffDOaQuOFkX/giphy.gif",
+          "preview_url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllbWc4ZGN0enJhYjBrb2N4MTYxbjNiY2RrOHc3OGpvbXRieWp0NmlndiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/OwrFzTXffDOaQuOFkX/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/cat-silly-fall-over-OwrFzTXffDOaQuOFkX"
+        },
+        {
+          "id": "56vAbt2ZgrBYUCj8YT",
+          "title": "National Hockey League Falling GIF by NHL",
+          "rating": "g",
+          "url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllbWc4ZGN0enJhYjBrb2N4MTYxbjNiY2RrOHc3OGpvbXRieWp0NmlndiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/56vAbt2ZgrBYUCj8YT/giphy.gif",
+          "preview_url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllbWc4ZGN0enJhYjBrb2N4MTYxbjNiY2RrOHc3OGpvbXRieWp0NmlndiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/56vAbt2ZgrBYUCj8YT/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/nhl-florida-panthers-56vAbt2ZgrBYUCj8YT"
+        },
+        {
+          "id": "Qq1l2zYgSbUMlnEwxA",
+          "title": "National Hockey League Falling GIF by NHL",
+          "rating": "g",
+          "url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllbWc4ZGN0enJhYjBrb2N4MTYxbjNiY2RrOHc3OGpvbXRieWp0NmlndiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Qq1l2zYgSbUMlnEwxA/giphy.gif",
+          "preview_url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllbWc4ZGN0enJhYjBrb2N4MTYxbjNiY2RrOHc3OGpvbXRieWp0NmlndiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Qq1l2zYgSbUMlnEwxA/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/nhl-sports-hockey-national-league-Qq1l2zYgSbUMlnEwxA"
+        },
+        {
+          "id": "kx7rZa9KctXx1FsiQN",
+          "title": "",
+          "rating": "g",
+          "url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllaXdpaHQxZDkydnRlenczM3NoaGgycjY5MnFoNXgyZnRuamt3Z285eCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/kx7rZa9KctXx1FsiQN/giphy.gif",
+          "preview_url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllaXdpaHQxZDkydnRlenczM3NoaGgycjY5MnFoNXgyZnRuamt3Z285eCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/kx7rZa9KctXx1FsiQN/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/cat-rolling-eyes-watching-butterfly-insect-kx7rZa9KctXx1FsiQN"
+        },
+        {
+          "id": "xT1R9CDXKJ6JvAr1Sw",
+          "title": "nicksplat GIF",
+          "rating": "g",
+          "url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllaXdpaHQxZDkydnRlenczM3NoaGgycjY5MnFoNXgyZnRuamt3Z285eCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xT1R9CDXKJ6JvAr1Sw/giphy.gif",
+          "preview_url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllaXdpaHQxZDkydnRlenczM3NoaGgycjY5MnFoNXgyZnRuamt3Z285eCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xT1R9CDXKJ6JvAr1Sw/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/splat-nicksplat-catdog-xT1R9CDXKJ6JvAr1Sw"
+        },
+        {
+          "id": "3ohhwijdF7bBRguliw",
+          "title": "Happy Cat GIF by CsaK",
+          "rating": "g",
+          "url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllaXdpaHQxZDkydnRlenczM3NoaGgycjY5MnFoNXgyZnRuamt3Z285eCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3ohhwijdF7bBRguliw/giphy.gif",
+          "preview_url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllaXdpaHQxZDkydnRlenczM3NoaGgycjY5MnFoNXgyZnRuamt3Z285eCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3ohhwijdF7bBRguliw/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/cat-cute-roll-around-3ohhwijdF7bBRguliw"
+        },
+        {
+          "id": "ThIqvsHP57qIragbGF",
+          "title": "",
+          "rating": "g",
+          "url": "https://media4.giphy.com/media/v1.Y2lkPTBiOTNiZDllaXdpaHQxZDkydnRlenczM3NoaGgycjY5MnFoNXgyZnRuamt3Z285eCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ThIqvsHP57qIragbGF/giphy.gif",
+          "preview_url": "https://media4.giphy.com/media/v1.Y2lkPTBiOTNiZDllaXdpaHQxZDkydnRlenczM3NoaGgycjY5MnFoNXgyZnRuamt3Z285eCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ThIqvsHP57qIragbGF/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/cat-rolling-eyes-watching-butterfly-insect-ThIqvsHP57qIragbGF"
+        },
+        {
+          "id": "bfUhn2yZQpQY72W9QW",
+          "title": "Cat Playing GIF by La Guarimba Film Festival",
+          "rating": "g",
+          "url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllaXdpaHQxZDkydnRlenczM3NoaGgycjY5MnFoNXgyZnRuamt3Z285eCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/bfUhn2yZQpQY72W9QW/giphy.gif",
+          "preview_url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllaXdpaHQxZDkydnRlenczM3NoaGgycjY5MnFoNXgyZnRuamt3Z285eCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/bfUhn2yZQpQY72W9QW/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/laguarimba-cat-lazy-guarimba-bfUhn2yZQpQY72W9QW"
+        },
+        {
+          "id": "xrZuNcEAmTb6U",
+          "title": "rock n roll cat GIF",
+          "rating": "g",
+          "url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllaXdpaHQxZDkydnRlenczM3NoaGgycjY5MnFoNXgyZnRuamt3Z285eCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xrZuNcEAmTb6U/giphy.gif",
+          "preview_url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllaXdpaHQxZDkydnRlenczM3NoaGgycjY5MnFoNXgyZnRuamt3Z285eCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xrZuNcEAmTb6U/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/rock-n-roll-xrZuNcEAmTb6U"
+        },
+        {
+          "id": "Thkm88yyWvT2QhDmE7",
+          "title": "Cat Blanket GIF",
+          "rating": "g",
+          "url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllaXdpaHQxZDkydnRlenczM3NoaGgycjY5MnFoNXgyZnRuamt3Z285eCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Thkm88yyWvT2QhDmE7/giphy.gif",
+          "preview_url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllaXdpaHQxZDkydnRlenczM3NoaGgycjY5MnFoNXgyZnRuamt3Z285eCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Thkm88yyWvT2QhDmE7/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/cat-blanket-looking-around-say-what-Thkm88yyWvT2QhDmE7"
+        },
+        {
+          "id": "4LTGEdPBPjA10eKu1Dby",
+          "title": "cat rolling GIF by REBEKAH",
+          "rating": "g",
+          "url": "https://media4.giphy.com/media/v1.Y2lkPTBiOTNiZDllaXdpaHQxZDkydnRlenczM3NoaGgycjY5MnFoNXgyZnRuamt3Z285eCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/4LTGEdPBPjA10eKu1Dby/giphy.gif",
+          "preview_url": "https://media4.giphy.com/media/v1.Y2lkPTBiOTNiZDllaXdpaHQxZDkydnRlenczM3NoaGgycjY5MnFoNXgyZnRuamt3Z285eCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/4LTGEdPBPjA10eKu1Dby/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/rebekahkhuber-cat-rolling-4LTGEdPBPjA10eKu1Dby"
+        },
+        {
+          "id": "xoSaxIp8f9JPa",
+          "title": "cat rolls GIF",
+          "rating": "g",
+          "url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllbWFuYnhiOTd3a3kxZHA3OWE0YnpwNDVlODVqZnV6ZnEzZHE3c2t1dCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xoSaxIp8f9JPa/giphy.gif",
+          "preview_url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllbWFuYnhiOTd3a3kxZHA3OWE0YnpwNDVlODVqZnV6ZnEzZHE3c2t1dCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xoSaxIp8f9JPa/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/cat-rolls-xoSaxIp8f9JPa"
+        },
+        {
+          "id": "1SoUIWEXiqpQk",
+          "title": "cat doing GIF",
+          "rating": "g",
+          "url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllbWFuYnhiOTd3a3kxZHA3OWE0YnpwNDVlODVqZnV6ZnEzZHE3c2t1dCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/1SoUIWEXiqpQk/giphy.gif",
+          "preview_url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllbWFuYnhiOTd3a3kxZHA3OWE0YnpwNDVlODVqZnV6ZnEzZHE3c2t1dCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/1SoUIWEXiqpQk/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/cat-doing-somersaults-1SoUIWEXiqpQk"
+        },
+        {
+          "id": "8dTuHJeEMjxW8",
+          "title": "black and white laughing GIF",
+          "rating": "g",
+          "url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllbWFuYnhiOTd3a3kxZHA3OWE0YnpwNDVlODVqZnV6ZnEzZHE3c2t1dCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/8dTuHJeEMjxW8/giphy.gif",
+          "preview_url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllbWFuYnhiOTd3a3kxZHA3OWE0YnpwNDVlODVqZnV6ZnEzZHE3c2t1dCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/8dTuHJeEMjxW8/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/cat-funny-black-and-white-8dTuHJeEMjxW8"
+        },
+        {
+          "id": "21PhU7UYGkvaHmUpZ3",
+          "title": "happy big cat GIF by Cincinnati Zoo",
+          "rating": "g",
+          "url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllbWFuYnhiOTd3a3kxZHA3OWE0YnpwNDVlODVqZnV6ZnEzZHE3c2t1dCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/21PhU7UYGkvaHmUpZ3/giphy.gif",
+          "preview_url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllbWFuYnhiOTd3a3kxZHA3OWE0YnpwNDVlODVqZnV6ZnEzZHE3c2t1dCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/21PhU7UYGkvaHmUpZ3/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/cincinnatizoo-zoo-cincinnati-21PhU7UYGkvaHmUpZ3"
+        },
+        {
+          "id": "l2JIcQ4UH5SoPtMJi",
+          "title": "excited slow motion GIF by Cats the Musical",
+          "rating": "g",
+          "url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllbWFuYnhiOTd3a3kxZHA3OWE0YnpwNDVlODVqZnV6ZnEzZHE3c2t1dCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l2JIcQ4UH5SoPtMJi/giphy.gif",
+          "preview_url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllbWFuYnhiOTd3a3kxZHA3OWE0YnpwNDVlODVqZnV6ZnEzZHE3c2t1dCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l2JIcQ4UH5SoPtMJi/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/cats-flip-musical-l2JIcQ4UH5SoPtMJi"
+        },
+        {
+          "id": "oBwfmbTEPqjR0hqt3v",
+          "title": "Art Love GIF by John Lennon",
+          "rating": "g",
+          "url": "https://media0.giphy.com/media/v1.Y2lkPTBiOTNiZDllbWFuYnhiOTd3a3kxZHA3OWE0YnpwNDVlODVqZnV6ZnEzZHE3c2t1dCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/oBwfmbTEPqjR0hqt3v/giphy.gif",
+          "preview_url": "https://media0.giphy.com/media/v1.Y2lkPTBiOTNiZDllbWFuYnhiOTd3a3kxZHA3OWE0YnpwNDVlODVqZnV6ZnEzZHE3c2t1dCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/oBwfmbTEPqjR0hqt3v/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/johnlennon-art-thebeatles-linedrawing-oBwfmbTEPqjR0hqt3v"
+        },
+        {
+          "id": "TSSmFOid0tFlIEmSYf",
+          "title": "Consegui I Did It GIF",
+          "rating": "g",
+          "url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllbWFuYnhiOTd3a3kxZHA3OWE0YnpwNDVlODVqZnV6ZnEzZHE3c2t1dCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/TSSmFOid0tFlIEmSYf/giphy.gif",
+          "preview_url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllbWFuYnhiOTd3a3kxZHA3OWE0YnpwNDVlODVqZnV6ZnEzZHE3c2t1dCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/TSSmFOid0tFlIEmSYf/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/salto-cambalhota-gato-dando-TSSmFOid0tFlIEmSYf"
+        },
+        {
+          "id": "vjfVHiiUi2LiZ3c30U",
+          "title": "Well Done Yes GIF by Busythings",
+          "rating": "g",
+          "url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllbWFuYnhiOTd3a3kxZHA3OWE0YnpwNDVlODVqZnV6ZnEzZHE3c2t1dCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/vjfVHiiUi2LiZ3c30U/giphy.gif",
+          "preview_url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllbWFuYnhiOTd3a3kxZHA3OWE0YnpwNDVlODVqZnV6ZnEzZHE3c2t1dCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/vjfVHiiUi2LiZ3c30U/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/BusyThings-excellent-busythings-busy-things-vjfVHiiUi2LiZ3c30U"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "caption": "Meow that echoes like a battle cry.",
+      "duration_ms": 2100,
+      "mood_keyword": "cat meowing loudly",
+      "candidates": [
+        {
+          "id": "23gHhshZIe2uVcOTxi",
+          "title": "",
+          "rating": "g",
+          "url": "https://media4.giphy.com/media/v1.Y2lkPTBiOTNiZDllMzNtYmUxMGs4dTZ1eHg4dHVtMGFhenFkMThlaTIwaWpnMTQ5bXJxcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/23gHhshZIe2uVcOTxi/giphy.gif",
+          "preview_url": "https://media4.giphy.com/media/v1.Y2lkPTBiOTNiZDllMzNtYmUxMGs4dTZ1eHg4dHVtMGFhenFkMThlaTIwaWpnMTQ5bXJxcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/23gHhshZIe2uVcOTxi/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/black-cat-meow-meowing-23gHhshZIe2uVcOTxi"
+        },
+        {
+          "id": "CLJObmqmzxa1N6GAxB",
+          "title": "Vibe Dancing GIF",
+          "rating": "g",
+          "url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllMzNtYmUxMGs4dTZ1eHg4dHVtMGFhenFkMThlaTIwaWpnMTQ5bXJxcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/CLJObmqmzxa1N6GAxB/giphy.gif",
+          "preview_url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllMzNtYmUxMGs4dTZ1eHg4dHVtMGFhenFkMThlaTIwaWpnMTQ5bXJxcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/CLJObmqmzxa1N6GAxB/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/CLJObmqmzxa1N6GAxB"
+        },
+        {
+          "id": "h6d7XD7QXuY753M2nB",
+          "title": "Cat Meow GIF",
+          "rating": "g",
+          "url": "https://media4.giphy.com/media/v1.Y2lkPTBiOTNiZDllMzNtYmUxMGs4dTZ1eHg4dHVtMGFhenFkMThlaTIwaWpnMTQ5bXJxcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/h6d7XD7QXuY753M2nB/giphy.gif",
+          "preview_url": "https://media4.giphy.com/media/v1.Y2lkPTBiOTNiZDllMzNtYmUxMGs4dTZ1eHg4dHVtMGFhenFkMThlaTIwaWpnMTQ5bXJxcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/h6d7XD7QXuY753M2nB/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/catty-imazz-boniii-h6d7XD7QXuY753M2nB"
+        },
+        {
+          "id": "C7grnU4M3o5on6ALso",
+          "title": "Cat Meow GIF",
+          "rating": "g",
+          "url": "https://media0.giphy.com/media/v1.Y2lkPTBiOTNiZDllMzNtYmUxMGs4dTZ1eHg4dHVtMGFhenFkMThlaTIwaWpnMTQ5bXJxcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/C7grnU4M3o5on6ALso/giphy.gif",
+          "preview_url": "https://media0.giphy.com/media/v1.Y2lkPTBiOTNiZDllMzNtYmUxMGs4dTZ1eHg4dHVtMGFhenFkMThlaTIwaWpnMTQ5bXJxcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/C7grnU4M3o5on6ALso/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/cat-meow-meowstars-C7grnU4M3o5on6ALso"
+        },
+        {
+          "id": "hfgi4lb6KT84F25Zbf",
+          "title": "Cat Meow GIF",
+          "rating": "g",
+          "url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllMzNtYmUxMGs4dTZ1eHg4dHVtMGFhenFkMThlaTIwaWpnMTQ5bXJxcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/hfgi4lb6KT84F25Zbf/giphy.gif",
+          "preview_url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllMzNtYmUxMGs4dTZ1eHg4dHVtMGFhenFkMThlaTIwaWpnMTQ5bXJxcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/hfgi4lb6KT84F25Zbf/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/meow-silly-cat-nsb14-hfgi4lb6KT84F25Zbf"
+        },
+        {
+          "id": "VFan3BwgJDo3HFmW61",
+          "title": "Dance Cat GIF",
+          "rating": "g",
+          "url": "https://media4.giphy.com/media/v1.Y2lkPTBiOTNiZDllMzNtYmUxMGs4dTZ1eHg4dHVtMGFhenFkMThlaTIwaWpnMTQ5bXJxcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/VFan3BwgJDo3HFmW61/giphy.gif",
+          "preview_url": "https://media4.giphy.com/media/v1.Y2lkPTBiOTNiZDllMzNtYmUxMGs4dTZ1eHg4dHVtMGFhenFkMThlaTIwaWpnMTQ5bXJxcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/VFan3BwgJDo3HFmW61/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/dance-ai-meowtakeover-VFan3BwgJDo3HFmW61"
+        },
+        {
+          "id": "QZjEU9qpCXZ8m3JiWR",
+          "title": "",
+          "rating": "g",
+          "url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllMzNtYmUxMGs4dTZ1eHg4dHVtMGFhenFkMThlaTIwaWpnMTQ5bXJxcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/QZjEU9qpCXZ8m3JiWR/giphy.gif",
+          "preview_url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllMzNtYmUxMGs4dTZ1eHg4dHVtMGFhenFkMThlaTIwaWpnMTQ5bXJxcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/QZjEU9qpCXZ8m3JiWR/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/serious-black-cat-QZjEU9qpCXZ8m3JiWR"
+        },
+        {
+          "id": "uvjtUkaj7V9te",
+          "title": "black cat GIF",
+          "rating": "g",
+          "url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllMzNtYmUxMGs4dTZ1eHg4dHVtMGFhenFkMThlaTIwaWpnMTQ5bXJxcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/uvjtUkaj7V9te/giphy.gif",
+          "preview_url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllMzNtYmUxMGs4dTZ1eHg4dHVtMGFhenFkMThlaTIwaWpnMTQ5bXJxcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/uvjtUkaj7V9te/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/cat-black-kitten-uvjtUkaj7V9te"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "caption": "Rides a bike like a pro, no training needed.",
+      "duration_ms": 3000,
+      "mood_keyword": "cat riding bike",
+      "candidates": [
+        {
+          "id": "MjiO4GHq4LpGE",
+          "title": "Cat Bike GIF",
+          "rating": "g",
+          "url": "https://media0.giphy.com/media/v1.Y2lkPTBiOTNiZDllbXpueWN3NXY5b2s3aW1ibW9ldmdycjQybWJzZ20wNXBteThnOWFqaiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/MjiO4GHq4LpGE/giphy.gif",
+          "preview_url": "https://media0.giphy.com/media/v1.Y2lkPTBiOTNiZDllbXpueWN3NXY5b2s3aW1ibW9ldmdycjQybWJzZ20wNXBteThnOWFqaiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/MjiO4GHq4LpGE/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/ride-MjiO4GHq4LpGE"
+        },
+        {
+          "id": "TWH3IIPuGyxsOpOZin",
+          "title": "Bike Exercising GIF by Tutimon",
+          "rating": "g",
+          "url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllbXpueWN3NXY5b2s3aW1ibW9ldmdycjQybWJzZ20wNXBteThnOWFqaiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/TWH3IIPuGyxsOpOZin/giphy.gif",
+          "preview_url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllbXpueWN3NXY5b2s3aW1ibW9ldmdycjQybWJzZ20wNXBteThnOWFqaiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/TWH3IIPuGyxsOpOZin/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/tutimon-cycling-momo-cardio-TWH3IIPuGyxsOpOZin"
+        },
+        {
+          "id": "apofSPHLU67hOaOKvN",
+          "title": "Cat Goes For Ride On Biking Humans Shoulders GIF by ViralHog",
+          "rating": "g",
+          "url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllbXpueWN3NXY5b2s3aW1ibW9ldmdycjQybWJzZ20wNXBteThnOWFqaiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/apofSPHLU67hOaOKvN/giphy.gif",
+          "preview_url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllbXpueWN3NXY5b2s3aW1ibW9ldmdycjQybWJzZ20wNXBteThnOWFqaiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/apofSPHLU67hOaOKvN/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/viralhog-viral-hog-cat-goes-for-ride-on-biking-humans-shoulders-apofSPHLU67hOaOKvN"
+        },
+        {
+          "id": "d3FActtVPJ5XExEY",
+          "title": "muppets bikes GIF",
+          "rating": "g",
+          "url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllbXpueWN3NXY5b2s3aW1ibW9ldmdycjQybWJzZ20wNXBteThnOWFqaiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/d3FActtVPJ5XExEY/giphy.gif",
+          "preview_url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllbXpueWN3NXY5b2s3aW1ibW9ldmdycjQybWJzZ20wNXBteThnOWFqaiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/d3FActtVPJ5XExEY/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/bikes-bike-riding-month-d3FActtVPJ5XExEY"
+        },
+        {
+          "id": "tvOLGZFBpMF3ls4vgZ",
+          "title": "Red Cat GIF",
+          "rating": "g",
+          "url": "https://media0.giphy.com/media/v1.Y2lkPTBiOTNiZDllbXpueWN3NXY5b2s3aW1ibW9ldmdycjQybWJzZ20wNXBteThnOWFqaiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/tvOLGZFBpMF3ls4vgZ/giphy.gif",
+          "preview_url": "https://media0.giphy.com/media/v1.Y2lkPTBiOTNiZDllbXpueWN3NXY5b2s3aW1ibW9ldmdycjQybWJzZ20wNXBteThnOWFqaiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/tvOLGZFBpMF3ls4vgZ/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/christina-pencil-cat-christinapencil-tvOLGZFBpMF3ls4vgZ"
+        },
+        {
+          "id": "2tQTNa3JAbJtDGPmZx",
+          "title": "Riding A Bike GIF",
+          "rating": "g",
+          "url": "https://media0.giphy.com/media/v1.Y2lkPTBiOTNiZDllbXpueWN3NXY5b2s3aW1ibW9ldmdycjQybWJzZ20wNXBteThnOWFqaiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/2tQTNa3JAbJtDGPmZx/giphy.gif",
+          "preview_url": "https://media0.giphy.com/media/v1.Y2lkPTBiOTNiZDllbXpueWN3NXY5b2s3aW1ibW9ldmdycjQybWJzZ20wNXBteThnOWFqaiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/2tQTNa3JAbJtDGPmZx/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/lunchtr-riding-a-bike-in-public-jack-funny-313-black-man-lunch-tre-2tQTNa3JAbJtDGPmZx"
+        },
+        {
+          "id": "6klKY9ggNR744",
+          "title": "bike ride GIF",
+          "rating": "g",
+          "url": "https://media4.giphy.com/media/v1.Y2lkPTBiOTNiZDllbXpueWN3NXY5b2s3aW1ibW9ldmdycjQybWJzZ20wNXBteThnOWFqaiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/6klKY9ggNR744/giphy.gif",
+          "preview_url": "https://media4.giphy.com/media/v1.Y2lkPTBiOTNiZDllbXpueWN3NXY5b2s3aW1ibW9ldmdycjQybWJzZ20wNXBteThnOWFqaiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/6klKY9ggNR744/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/trick-bike-6klKY9ggNR744"
+        },
+        {
+          "id": "wg4y5TWOFXN3a",
+          "title": "Art Bike GIF by Electric Cyclery",
+          "rating": "g",
+          "url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllbXpueWN3NXY5b2s3aW1ibW9ldmdycjQybWJzZ20wNXBteThnOWFqaiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/wg4y5TWOFXN3a/giphy.gif",
+          "preview_url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllbXpueWN3NXY5b2s3aW1ibW9ldmdycjQybWJzZ20wNXBteThnOWFqaiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/wg4y5TWOFXN3a/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/electriccyclery-art-bike-wg4y5TWOFXN3a"
+        },
+        {
+          "id": "6XuHvwAcJmsZG",
+          "title": "car GIF",
+          "rating": "g",
+          "url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllcDZ3dG9pdDVoYXcyczF2ajJ2Z3dndnJkaHN5YzVrcDJxZzhkMW04cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/6XuHvwAcJmsZG/giphy.gif",
+          "preview_url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllcDZ3dG9pdDVoYXcyczF2ajJ2Z3dndnJkaHN5YzVrcDJxZzhkMW04cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/6XuHvwAcJmsZG/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/car-cat-6XuHvwAcJmsZG"
+        },
+        {
+          "id": "Y7m1lXTBnLJK0MLFpS",
+          "title": "",
+          "rating": "g",
+          "url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllcDZ3dG9pdDVoYXcyczF2ajJ2Z3dndnJkaHN5YzVrcDJxZzhkMW04cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Y7m1lXTBnLJK0MLFpS/giphy.gif",
+          "preview_url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllcDZ3dG9pdDVoYXcyczF2ajJ2Z3dndnJkaHN5YzVrcDJxZzhkMW04cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Y7m1lXTBnLJK0MLFpS/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/cat-cats-cars-Y7m1lXTBnLJK0MLFpS"
+        },
+        {
+          "id": "2blIS3zwdrlHa",
+          "title": "driving like a boss GIF",
+          "rating": "g",
+          "url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllcDZ3dG9pdDVoYXcyczF2ajJ2Z3dndnJkaHN5YzVrcDJxZzhkMW04cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/2blIS3zwdrlHa/giphy.gif",
+          "preview_url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllcDZ3dG9pdDVoYXcyczF2ajJ2Z3dndnJkaHN5YzVrcDJxZzhkMW04cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/2blIS3zwdrlHa/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/car-funny-2blIS3zwdrlHa"
+        },
+        {
+          "id": "ZsZmffS4YS5yw",
+          "title": "car deal with it GIF",
+          "rating": "g",
+          "url": "https://media4.giphy.com/media/v1.Y2lkPTBiOTNiZDllcDZ3dG9pdDVoYXcyczF2ajJ2Z3dndnJkaHN5YzVrcDJxZzhkMW04cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ZsZmffS4YS5yw/giphy.gif",
+          "preview_url": "https://media4.giphy.com/media/v1.Y2lkPTBiOTNiZDllcDZ3dG9pdDVoYXcyczF2ajJ2Z3dndnJkaHN5YzVrcDJxZzhkMW04cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ZsZmffS4YS5yw/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/car-80s-deal-with-it-ZsZmffS4YS5yw"
+        },
+        {
+          "id": "mRpYh11bLKZlm",
+          "title": "girl car GIF",
+          "rating": "g",
+          "url": "https://media0.giphy.com/media/v1.Y2lkPTBiOTNiZDllcDZ3dG9pdDVoYXcyczF2ajJ2Z3dndnJkaHN5YzVrcDJxZzhkMW04cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/mRpYh11bLKZlm/giphy.gif",
+          "preview_url": "https://media0.giphy.com/media/v1.Y2lkPTBiOTNiZDllcDZ3dG9pdDVoYXcyczF2ajJ2Z3dndnJkaHN5YzVrcDJxZzhkMW04cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/mRpYh11bLKZlm/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/girl-car-kid-mRpYh11bLKZlm"
+        },
+        {
+          "id": "A1OFQq2KZaTAKuCx3r",
+          "title": "Little Tikes Toy Car GIF",
+          "rating": "g",
+          "url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllcDZ3dG9pdDVoYXcyczF2ajJ2Z3dndnJkaHN5YzVrcDJxZzhkMW04cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/A1OFQq2KZaTAKuCx3r/giphy.gif",
+          "preview_url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllcDZ3dG9pdDVoYXcyczF2ajJ2Z3dndnJkaHN5YzVrcDJxZzhkMW04cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/A1OFQq2KZaTAKuCx3r/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/toy-car-small-jmiblack-A1OFQq2KZaTAKuCx3r"
+        },
+        {
+          "id": "dWTUw0ngTLFOKqh6GU",
+          "title": "Cat Car GIF by JustViral.Net",
+          "rating": "g",
+          "url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllcDZ3dG9pdDVoYXcyczF2ajJ2Z3dndnJkaHN5YzVrcDJxZzhkMW04cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/dWTUw0ngTLFOKqh6GU/giphy.gif",
+          "preview_url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllcDZ3dG9pdDVoYXcyczF2ajJ2Z3dndnJkaHN5YzVrcDJxZzhkMW04cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/dWTUw0ngTLFOKqh6GU/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/justviralnet-funny-cat-car-dWTUw0ngTLFOKqh6GU"
+        },
+        {
+          "id": "P9cVQuJXU1dIxRRsS9",
+          "title": "Car Burger GIF",
+          "rating": "g",
+          "url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllcDZ3dG9pdDVoYXcyczF2ajJ2Z3dndnJkaHN5YzVrcDJxZzhkMW04cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/P9cVQuJXU1dIxRRsS9/giphy.gif",
+          "preview_url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllcDZ3dG9pdDVoYXcyczF2ajJ2Z3dndnJkaHN5YzVrcDJxZzhkMW04cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/P9cVQuJXU1dIxRRsS9/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/meme-jatiyo-burger-de-en-es-cat-la-se-P9cVQuJXU1dIxRRsS9"
+        },
+        {
+          "id": "rahlnhLcw5tmTSQCUu",
+          "title": "Oregon Trail Vintage GIF by US National Archives",
+          "rating": "g",
+          "url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllbGVkeW1xcmppZzVrdXFzbW56d2I1M2d2ZW43NGFhNDJheWxjZTM2MyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/rahlnhLcw5tmTSQCUu/giphy.gif",
+          "preview_url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllbGVkeW1xcmppZzVrdXFzbW56d2I1M2d2ZW43NGFhNDJheWxjZTM2MyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/rahlnhLcw5tmTSQCUu/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/usnationalarchives-vintage-archivesgif-naid23993-rahlnhLcw5tmTSQCUu"
+        },
+        {
+          "id": "sMK7zYV1hGGAajEznq",
+          "title": "Squinting For Real GIF",
+          "rating": "g",
+          "url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllbGVkeW1xcmppZzVrdXFzbW56d2I1M2d2ZW43NGFhNDJheWxjZTM2MyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/sMK7zYV1hGGAajEznq/giphy.gif",
+          "preview_url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllbGVkeW1xcmppZzVrdXFzbW56d2I1M2d2ZW43NGFhNDJheWxjZTM2MyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/sMK7zYV1hGGAajEznq/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/unc-for-real-sMK7zYV1hGGAajEznq"
+        },
+        {
+          "id": "jPfof9eZq78nNwuQEU",
+          "title": "Cute Cat Cats In Boxes GIF",
+          "rating": "g",
+          "url": "https://media0.giphy.com/media/v1.Y2lkPTBiOTNiZDllbGVkeW1xcmppZzVrdXFzbW56d2I1M2d2ZW43NGFhNDJheWxjZTM2MyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/jPfof9eZq78nNwuQEU/giphy.gif",
+          "preview_url": "https://media0.giphy.com/media/v1.Y2lkPTBiOTNiZDllbGVkeW1xcmppZzVrdXFzbW56d2I1M2d2ZW43NGFhNDJheWxjZTM2MyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/jPfof9eZq78nNwuQEU/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/ruposh-cat-gang-group-jPfof9eZq78nNwuQEU"
+        },
+        {
+          "id": "h6AMD4GXFxO2k",
+          "title": "cat roomba GIF",
+          "rating": "g",
+          "url": "https://media4.giphy.com/media/v1.Y2lkPTBiOTNiZDllbGVkeW1xcmppZzVrdXFzbW56d2I1M2d2ZW43NGFhNDJheWxjZTM2MyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/h6AMD4GXFxO2k/giphy.gif",
+          "preview_url": "https://media4.giphy.com/media/v1.Y2lkPTBiOTNiZDllbGVkeW1xcmppZzVrdXFzbW56d2I1M2d2ZW43NGFhNDJheWxjZTM2MyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/h6AMD4GXFxO2k/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/cat-roomba-ride-h6AMD4GXFxO2k"
+        },
+        {
+          "id": "Ph1q2UUVyZYcg",
+          "title": "cat horse GIF",
+          "rating": "g",
+          "url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllbGVkeW1xcmppZzVrdXFzbW56d2I1M2d2ZW43NGFhNDJheWxjZTM2MyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Ph1q2UUVyZYcg/giphy.gif",
+          "preview_url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllbGVkeW1xcmppZzVrdXFzbW56d2I1M2d2ZW43NGFhNDJheWxjZTM2MyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Ph1q2UUVyZYcg/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/cat-horse-riding-a-pony-Ph1q2UUVyZYcg"
+        },
+        {
+          "id": "xjBQzCDwHRULrgKDGs",
+          "title": "3-0 Cat Meme GIF",
+          "rating": "g",
+          "url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllbGVkeW1xcmppZzVrdXFzbW56d2I1M2d2ZW43NGFhNDJheWxjZTM2MyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xjBQzCDwHRULrgKDGs/giphy.gif",
+          "preview_url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllbGVkeW1xcmppZzVrdXFzbW56d2I1M2d2ZW43NGFhNDJheWxjZTM2MyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xjBQzCDwHRULrgKDGs/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/xjBQzCDwHRULrgKDGs"
+        },
+        {
+          "id": "eMJ8UvgfsfPSIoU41d",
+          "title": "All Together Ross GIF by MASTERPIECE | PBS",
+          "rating": "g",
+          "url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllbGVkeW1xcmppZzVrdXFzbW56d2I1M2d2ZW43NGFhNDJheWxjZTM2MyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/eMJ8UvgfsfPSIoU41d/giphy.gif",
+          "preview_url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllbGVkeW1xcmppZzVrdXFzbW56d2I1M2d2ZW43NGFhNDJheWxjZTM2MyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/eMJ8UvgfsfPSIoU41d/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/masterpiecepbs-all-together-carriage-ride-wagon-eMJ8UvgfsfPSIoU41d"
+        },
+        {
+          "id": "d4CnuaS1BQl7W5nowu",
+          "title": "Not Funny Seriously GIF",
+          "rating": "g",
+          "url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllbGVkeW1xcmppZzVrdXFzbW56d2I1M2d2ZW43NGFhNDJheWxjZTM2MyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/d4CnuaS1BQl7W5nowu/giphy.gif",
+          "preview_url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllbGVkeW1xcmppZzVrdXFzbW56d2I1M2d2ZW43NGFhNDJheWxjZTM2MyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/d4CnuaS1BQl7W5nowu/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/really-not-funny-cool-d4CnuaS1BQl7W5nowu"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "caption": "Laser beam becomes makeshift grappling hook.",
+      "duration_ms": 2300,
+      "mood_keyword": "cat laser aiming",
+      "candidates": [
+        {
+          "id": "10LkbTpwgPzWLu",
+          "title": "youtube cat GIF",
+          "rating": "g",
+          "url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDlldGthZTVncWhlam45N3c0anVudDJyN2xlc3gwZ3E5ZTVzbXg1aXpteiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/10LkbTpwgPzWLu/giphy.gif",
+          "preview_url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDlldGthZTVncWhlam45N3c0anVudDJyN2xlc3gwZ3E5ZTVzbXg1aXpteiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/10LkbTpwgPzWLu/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/cat-youtube-eyes-10LkbTpwgPzWLu"
+        },
+        {
+          "id": "aRjH97A7rK74c",
+          "title": "cat laser GIF",
+          "rating": "g",
+          "url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDlldGthZTVncWhlam45N3c0anVudDJyN2xlc3gwZ3E5ZTVzbXg1aXpteiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/aRjH97A7rK74c/giphy.gif",
+          "preview_url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDlldGthZTVncWhlam45N3c0anVudDJyN2xlc3gwZ3E5ZTVzbXg1aXpteiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/aRjH97A7rK74c/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/cat-laser-alx-aRjH97A7rK74c"
+        },
+        {
+          "id": "lQtw1JR5ULH0I",
+          "title": "Jackie Kennedy Cat GIF",
+          "rating": "g",
+          "url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDlldGthZTVncWhlam45N3c0anVudDJyN2xlc3gwZ3E5ZTVzbXg1aXpteiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lQtw1JR5ULH0I/giphy.gif",
+          "preview_url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDlldGthZTVncWhlam45N3c0anVudDJyN2xlc3gwZ3E5ZTVzbXg1aXpteiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lQtw1JR5ULH0I/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/cats-lazer-eyes-jackie-o-lQtw1JR5ULH0I"
+        },
+        {
+          "id": "3nszumcUF9IIww0Wlg",
+          "title": "fat cat GIF",
+          "rating": "g",
+          "url": "https://media0.giphy.com/media/v1.Y2lkPTBiOTNiZDlldGthZTVncWhlam45N3c0anVudDJyN2xlc3gwZ3E5ZTVzbXg1aXpteiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3nszumcUF9IIww0Wlg/giphy.gif",
+          "preview_url": "https://media0.giphy.com/media/v1.Y2lkPTBiOTNiZDlldGthZTVncWhlam45N3c0anVudDJyN2xlc3gwZ3E5ZTVzbXg1aXpteiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3nszumcUF9IIww0Wlg/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/cat-nope-fat-3nszumcUF9IIww0Wlg"
+        },
+        {
+          "id": "ruCg20L6H72TK",
+          "title": "Eyes Laser GIF",
+          "rating": "g",
+          "url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDlldGthZTVncWhlam45N3c0anVudDJyN2xlc3gwZ3E5ZTVzbXg1aXpteiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ruCg20L6H72TK/giphy.gif",
+          "preview_url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDlldGthZTVncWhlam45N3c0anVudDJyN2xlc3gwZ3E5ZTVzbXg1aXpteiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ruCg20L6H72TK/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/trippy-eyes-laser-ruCg20L6H72TK"
+        },
+        {
+          "id": "Vy1fRaUwQZCZMyoAT7",
+          "title": "80S Cats GIF by Heartland Animal Shelter",
+          "rating": "g",
+          "url": "https://media0.giphy.com/media/v1.Y2lkPTBiOTNiZDlldGthZTVncWhlam45N3c0anVudDJyN2xlc3gwZ3E5ZTVzbXg1aXpteiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Vy1fRaUwQZCZMyoAT7/giphy.gif",
+          "preview_url": "https://media0.giphy.com/media/v1.Y2lkPTBiOTNiZDlldGthZTVncWhlam45N3c0anVudDJyN2xlc3gwZ3E5ZTVzbXg1aXpteiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Vy1fRaUwQZCZMyoAT7/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/Heartland-Animal-Shelter-80s-lasers-laser-cat-Vy1fRaUwQZCZMyoAT7"
+        },
+        {
+          "id": "lu1uSn1PBdzBS",
+          "title": "laser pointer GIF",
+          "rating": "g",
+          "url": "https://media4.giphy.com/media/v1.Y2lkPTBiOTNiZDlldGthZTVncWhlam45N3c0anVudDJyN2xlc3gwZ3E5ZTVzbXg1aXpteiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lu1uSn1PBdzBS/giphy.gif",
+          "preview_url": "https://media4.giphy.com/media/v1.Y2lkPTBiOTNiZDlldGthZTVncWhlam45N3c0anVudDJyN2xlc3gwZ3E5ZTVzbXg1aXpteiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lu1uSn1PBdzBS/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/classic-laser-pointer-lu1uSn1PBdzBS"
+        },
+        {
+          "id": "Oebj5fZNZOdwI",
+          "title": "cat laser GIF",
+          "rating": "g",
+          "url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDlldGthZTVncWhlam45N3c0anVudDJyN2xlc3gwZ3E5ZTVzbXg1aXpteiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Oebj5fZNZOdwI/giphy.gif",
+          "preview_url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDlldGthZTVncWhlam45N3c0anVudDJyN2xlc3gwZ3E5ZTVzbXg1aXpteiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Oebj5fZNZOdwI/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/crazy-laser-pointer-Oebj5fZNZOdwI"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "caption": "Back to nap time, cape folded.",
+      "duration_ms": 2500,
+      "mood_keyword": "cat sleeping curled",
+      "candidates": [
+        {
+          "id": "4PEksDDenPVrW",
+          "title": "Cat Olympic GIF",
+          "rating": "g",
+          "url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllcW95d2k5MnVidndreTFwcDNtOHBobTl3cWIxaHhxNzV0anYxeDU1cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/4PEksDDenPVrW/giphy.gif",
+          "preview_url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllcW95d2k5MnVidndreTFwcDNtOHBobTl3cWIxaHhxNzV0anYxeDU1cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/4PEksDDenPVrW/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/cat-olympic-curling-4PEksDDenPVrW"
+        },
+        {
+          "id": "p48F7LHfETH8Y",
+          "title": "cat falling GIF",
+          "rating": "g",
+          "url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllcW95d2k5MnVidndreTFwcDNtOHBobTl3cWIxaHhxNzV0anYxeDU1cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/p48F7LHfETH8Y/giphy.gif",
+          "preview_url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllcW95d2k5MnVidndreTFwcDNtOHBobTl3cWIxaHhxNzV0anYxeDU1cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/p48F7LHfETH8Y/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/cat-falling-asleep-p48F7LHfETH8Y"
+        },
+        {
+          "id": "wUME5llmmhG24",
+          "title": "cats elvis GIF",
+          "rating": "g",
+          "url": "https://media0.giphy.com/media/v1.Y2lkPTBiOTNiZDllcW95d2k5MnVidndreTFwcDNtOHBobTl3cWIxaHhxNzV0anYxeDU1cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/wUME5llmmhG24/giphy.gif",
+          "preview_url": "https://media0.giphy.com/media/v1.Y2lkPTBiOTNiZDllcW95d2k5MnVidndreTFwcDNtOHBobTl3cWIxaHhxNzV0anYxeDU1cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/wUME5llmmhG24/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/elvis-lip-curl-wUME5llmmhG24"
+        },
+        {
+          "id": "tOwkgfESVDua4",
+          "title": "Cat Falling GIF",
+          "rating": "g",
+          "url": "https://media0.giphy.com/media/v1.Y2lkPTBiOTNiZDllcW95d2k5MnVidndreTFwcDNtOHBobTl3cWIxaHhxNzV0anYxeDU1cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/tOwkgfESVDua4/giphy.gif",
+          "preview_url": "https://media0.giphy.com/media/v1.Y2lkPTBiOTNiZDllcW95d2k5MnVidndreTFwcDNtOHBobTl3cWIxaHhxNzV0anYxeDU1cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/tOwkgfESVDua4/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/cat-funny-tOwkgfESVDua4"
+        },
+        {
+          "id": "LjDcSZTXzS9Py",
+          "title": "Sleepy Cats GIF",
+          "rating": "g",
+          "url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllcW95d2k5MnVidndreTFwcDNtOHBobTl3cWIxaHhxNzV0anYxeDU1cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/LjDcSZTXzS9Py/giphy.gif",
+          "preview_url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllcW95d2k5MnVidndreTFwcDNtOHBobTl3cWIxaHhxNzV0anYxeDU1cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/LjDcSZTXzS9Py/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/cats-asleep-foster-LjDcSZTXzS9Py"
+        },
+        {
+          "id": "ldxslvRVGylmE",
+          "title": "cat sleeping GIF",
+          "rating": "g",
+          "url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllcW95d2k5MnVidndreTFwcDNtOHBobTl3cWIxaHhxNzV0anYxeDU1cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ldxslvRVGylmE/giphy.gif",
+          "preview_url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllcW95d2k5MnVidndreTFwcDNtOHBobTl3cWIxaHhxNzV0anYxeDU1cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ldxslvRVGylmE/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/cats-sleep-place-ldxslvRVGylmE"
+        },
+        {
+          "id": "AvmJyX4gF9oAw",
+          "title": "tired cat GIF",
+          "rating": "g",
+          "url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllcW95d2k5MnVidndreTFwcDNtOHBobTl3cWIxaHhxNzV0anYxeDU1cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/AvmJyX4gF9oAw/giphy.gif",
+          "preview_url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllcW95d2k5MnVidndreTFwcDNtOHBobTl3cWIxaHhxNzV0anYxeDU1cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/AvmJyX4gF9oAw/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/times-alarm-snoozing-AvmJyX4gF9oAw"
+        },
+        {
+          "id": "t6cV5EFu66TqE",
+          "title": "cats attention GIF",
+          "rating": "g",
+          "url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllcW95d2k5MnVidndreTFwcDNtOHBobTl3cWIxaHhxNzV0anYxeDU1cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/t6cV5EFu66TqE/giphy.gif",
+          "preview_url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllcW95d2k5MnVidndreTFwcDNtOHBobTl3cWIxaHhxNzV0anYxeDU1cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/t6cV5EFu66TqE/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/cheezburger-attention-curls-t6cV5EFu66TqE"
+        },
+        {
+          "id": "ZAx34WzVKmbrS2NJMg",
+          "title": "",
+          "rating": "g",
+          "url": "https://media4.giphy.com/media/v1.Y2lkPTBiOTNiZDllY3VhdjRoejFqemhsZGIxNnJvMHR5ZGpndTJjcHM1aHdkOXppd2Z0aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ZAx34WzVKmbrS2NJMg/giphy.gif",
+          "preview_url": "https://media4.giphy.com/media/v1.Y2lkPTBiOTNiZDllY3VhdjRoejFqemhsZGIxNnJvMHR5ZGpndTJjcHM1aHdkOXppd2Z0aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ZAx34WzVKmbrS2NJMg/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/cat-cats-naps-ZAx34WzVKmbrS2NJMg"
+        },
+        {
+          "id": "GxQABXQhII7cY",
+          "title": "Nap Sleeping Cat GIF",
+          "rating": "g",
+          "url": "https://media0.giphy.com/media/v1.Y2lkPTBiOTNiZDllY3VhdjRoejFqemhsZGIxNnJvMHR5ZGpndTJjcHM1aHdkOXppd2Z0aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/GxQABXQhII7cY/giphy.gif",
+          "preview_url": "https://media0.giphy.com/media/v1.Y2lkPTBiOTNiZDllY3VhdjRoejFqemhsZGIxNnJvMHR5ZGpndTJjcHM1aHdkOXppd2Z0aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/GxQABXQhII7cY/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/nap-GxQABXQhII7cY"
+        },
+        {
+          "id": "EN2L7yi8THiX4VEoal",
+          "title": "Over It Cat GIF by Respective",
+          "rating": "g",
+          "url": "https://media4.giphy.com/media/v1.Y2lkPTBiOTNiZDllY3VhdjRoejFqemhsZGIxNnJvMHR5ZGpndTJjcHM1aHdkOXppd2Z0aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/EN2L7yi8THiX4VEoal/giphy.gif",
+          "preview_url": "https://media4.giphy.com/media/v1.Y2lkPTBiOTNiZDllY3VhdjRoejFqemhsZGIxNnJvMHR5ZGpndTJjcHM1aHdkOXppd2Z0aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/EN2L7yi8THiX4VEoal/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/RespectiveCollective-sleep-nap-face-down-EN2L7yi8THiX4VEoal"
+        },
+        {
+          "id": "6Q8tuKAOKGkP6",
+          "title": "Cat Kitty GIF",
+          "rating": "g",
+          "url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllY3VhdjRoejFqemhsZGIxNnJvMHR5ZGpndTJjcHM1aHdkOXppd2Z0aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/6Q8tuKAOKGkP6/giphy.gif",
+          "preview_url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllY3VhdjRoejFqemhsZGIxNnJvMHR5ZGpndTJjcHM1aHdkOXppd2Z0aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/6Q8tuKAOKGkP6/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/6Q8tuKAOKGkP6"
+        },
+        {
+          "id": "2zW5WSSp0umEHmqgTA",
+          "title": "Tabby Cat Smile GIF",
+          "rating": "g",
+          "url": "https://media4.giphy.com/media/v1.Y2lkPTBiOTNiZDllY3VhdjRoejFqemhsZGIxNnJvMHR5ZGpndTJjcHM1aHdkOXppd2Z0aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/2zW5WSSp0umEHmqgTA/giphy.gif",
+          "preview_url": "https://media4.giphy.com/media/v1.Y2lkPTBiOTNiZDllY3VhdjRoejFqemhsZGIxNnJvMHR5ZGpndTJjcHM1aHdkOXppd2Z0aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/2zW5WSSp0umEHmqgTA/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/cat-sleep-sleeping-2zW5WSSp0umEHmqgTA"
+        },
+        {
+          "id": "rOLfjPclfnNB3HHf3G",
+          "title": "Cat On Toilet GIF by Sueno Tattoo",
+          "rating": "g",
+          "url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllY3VhdjRoejFqemhsZGIxNnJvMHR5ZGpndTJjcHM1aHdkOXppd2Z0aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/rOLfjPclfnNB3HHf3G/giphy.gif",
+          "preview_url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllY3VhdjRoejFqemhsZGIxNnJvMHR5ZGpndTJjcHM1aHdkOXppd2Z0aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/rOLfjPclfnNB3HHf3G/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/SuenoTattoo-cat-in-restroom-nap-rOLfjPclfnNB3HHf3G"
+        },
+        {
+          "id": "Jjo6WPW26zDdS",
+          "title": "Cat Nap GIF",
+          "rating": "g",
+          "url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllY3VhdjRoejFqemhsZGIxNnJvMHR5ZGpndTJjcHM1aHdkOXppd2Z0aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Jjo6WPW26zDdS/giphy.gif",
+          "preview_url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllY3VhdjRoejFqemhsZGIxNnJvMHR5ZGpndTJjcHM1aHdkOXppd2Z0aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Jjo6WPW26zDdS/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/cat-tail-Jjo6WPW26zDdS"
+        },
+        {
+          "id": "n5GTGubDB1oLRZliaK",
+          "title": "Cat GIF by 60 Second Docs",
+          "rating": "g",
+          "url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllY3VhdjRoejFqemhsZGIxNnJvMHR5ZGpndTJjcHM1aHdkOXppd2Z0aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/n5GTGubDB1oLRZliaK/giphy.gif",
+          "preview_url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllY3VhdjRoejFqemhsZGIxNnJvMHR5ZGpndTJjcHM1aHdkOXppd2Z0aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/n5GTGubDB1oLRZliaK/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/60secdocs-cat-cats-napper-n5GTGubDB1oLRZliaK"
+        },
+        {
+          "id": "cY6KRjKUORrDPy70Qj",
+          "title": "Good Night Sleeping GIF by Lord Tofu Animation",
+          "rating": "g",
+          "url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllejdvam1lbWI0eHk3eW94bDFheDBxaHlvcmpla2VuZnBibmJrc2VzcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/cY6KRjKUORrDPy70Qj/giphy.gif",
+          "preview_url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllejdvam1lbWI0eHk3eW94bDFheDBxaHlvcmpla2VuZnBibmJrc2VzcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/cY6KRjKUORrDPy70Qj/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/cat-kawaii-white-cY6KRjKUORrDPy70Qj"
+        },
+        {
+          "id": "krk310xin2uxWo1ckK",
+          "title": "Good Night Cat GIF",
+          "rating": "g",
+          "url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllejdvam1lbWI0eHk3eW94bDFheDBxaHlvcmpla2VuZnBibmJrc2VzcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/krk310xin2uxWo1ckK/giphy.gif",
+          "preview_url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllejdvam1lbWI0eHk3eW94bDFheDBxaHlvcmpla2VuZnBibmJrc2VzcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/krk310xin2uxWo1ckK/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/blue-stars-night-cat-krk310xin2uxWo1ckK"
+        },
+        {
+          "id": "OKnGPXzyRA9bUa4k62",
+          "title": "Tired Good Night GIF by Simon Super Rabbit",
+          "rating": "g",
+          "url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllejdvam1lbWI0eHk3eW94bDFheDBxaHlvcmpla2VuZnBibmJrc2VzcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/OKnGPXzyRA9bUa4k62/giphy.gif",
+          "preview_url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllejdvam1lbWI0eHk3eW94bDFheDBxaHlvcmpla2VuZnBibmJrc2VzcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/OKnGPXzyRA9bUa4k62/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/simon-superrabbit-simon-simonsuperrabbit-simonrabbit-OKnGPXzyRA9bUa4k62"
+        },
+        {
+          "id": "nWXvAhwZySCFHWdHXm",
+          "title": "Good Night Cat GIF by JPedicini",
+          "rating": "g",
+          "url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllejdvam1lbWI0eHk3eW94bDFheDBxaHlvcmpla2VuZnBibmJrc2VzcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/nWXvAhwZySCFHWdHXm/giphy.gif",
+          "preview_url": "https://media2.giphy.com/media/v1.Y2lkPTBiOTNiZDllejdvam1lbWI0eHk3eW94bDFheDBxaHlvcmpla2VuZnBibmJrc2VzcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/nWXvAhwZySCFHWdHXm/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/MY-GIRLY-UNICORN-night-sleep-good-nWXvAhwZySCFHWdHXm"
+        },
+        {
+          "id": "pLh5zL7jhWj24CxTM9",
+          "title": "Good Night Stars GIF by Neeryletters",
+          "rating": "g",
+          "url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllejdvam1lbWI0eHk3eW94bDFheDBxaHlvcmpla2VuZnBibmJrc2VzcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/pLh5zL7jhWj24CxTM9/giphy.gif",
+          "preview_url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllejdvam1lbWI0eHk3eW94bDFheDBxaHlvcmpla2VuZnBibmJrc2VzcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/pLh5zL7jhWj24CxTM9/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/stars-sleep-well-good-nite-pLh5zL7jhWj24CxTM9"
+        },
+        {
+          "id": "59dWLme2bAmJl1Hm8f",
+          "title": "Fast Food Nopecat GIF",
+          "rating": "g",
+          "url": "https://media0.giphy.com/media/v1.Y2lkPTBiOTNiZDllejdvam1lbWI0eHk3eW94bDFheDBxaHlvcmpla2VuZnBibmJrc2VzcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/59dWLme2bAmJl1Hm8f/giphy.gif",
+          "preview_url": "https://media0.giphy.com/media/v1.Y2lkPTBiOTNiZDllejdvam1lbWI0eHk3eW94bDFheDBxaHlvcmpla2VuZnBibmJrc2VzcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/59dWLme2bAmJl1Hm8f/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/blue-cat-nopecat-midnight-snack-59dWLme2bAmJl1Hm8f"
+        },
+        {
+          "id": "TlMxlkgb9t4tZVB37K",
+          "title": "Sweet Dreams Bedtime GIF",
+          "rating": "g",
+          "url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllejdvam1lbWI0eHk3eW94bDFheDBxaHlvcmpla2VuZnBibmJrc2VzcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/TlMxlkgb9t4tZVB37K/giphy.gif",
+          "preview_url": "https://media3.giphy.com/media/v1.Y2lkPTBiOTNiZDllejdvam1lbWI0eHk3eW94bDFheDBxaHlvcmpla2VuZnBibmJrc2VzcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/TlMxlkgb9t4tZVB37K/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/goodnight-buonanotte-sleepwell-TlMxlkgb9t4tZVB37K"
+        },
+        {
+          "id": "Z92yFqpdiMB2xq0Jby",
+          "title": "Tired Good Night GIF by freshcake",
+          "rating": "g",
+          "url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllejdvam1lbWI0eHk3eW94bDFheDBxaHlvcmpla2VuZnBibmJrc2VzcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Z92yFqpdiMB2xq0Jby/giphy.gif",
+          "preview_url": "https://media1.giphy.com/media/v1.Y2lkPTBiOTNiZDllejdvam1lbWI0eHk3eW94bDFheDBxaHlvcmpla2VuZnBibmJrc2VzcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Z92yFqpdiMB2xq0Jby/100w.gif",
+          "giphy_page": "https://giphy.com/gifs/cartoon-animals-sleepy-Z92yFqpdiMB2xq0Jby"
+        }
+      ]
+    }
+  ]
+}

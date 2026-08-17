@@ -1,0 +1,41 @@
+{
+  "title": "Whisker Wonder: The Accidental Hero",
+  "scenes": [
+    {
+      "id": 1,
+      "caption": "Found a cape in the dryer, now it's a hero?",
+      "mood_keyword": "cat confused",
+      "duration_ms": 2400
+    },
+    {
+      "id": 2,
+      "caption": "A clumsy tumble saves the jewelry store.",
+      "mood_keyword": "cat tumbling",
+      "duration_ms": 2600
+    },
+    {
+      "id": 3,
+      "caption": "Meow that echoes like a battle cry.",
+      "mood_keyword": "cat meowing loudly",
+      "duration_ms": 2100
+    },
+    {
+      "id": 4,
+      "caption": "Rides a bike like a pro, no training needed.",
+      "mood_keyword": "cat riding bike",
+      "duration_ms": 3000
+    },
+    {
+      "id": 5,
+      "caption": "Laser beam becomes makeshift grappling hook.",
+      "mood_keyword": "cat laser aiming",
+      "duration_ms": 2300
+    },
+    {
+      "id": 6,
+      "caption": "Back to nap time, cape folded.",
+      "mood_keyword": "cat sleeping curled",
+      "duration_ms": 2500
+    }
+  ]
+}

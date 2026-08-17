@@ -8,3 +8,7 @@ __pycache__/
 
 # OS junk
 .DS_Store
+
+# Pipeline run-state — tracks which story folder scripts 02/03 operate on,
+# not something that belongs in the repo
+.current_story

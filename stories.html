@@ -214,8 +214,10 @@
 </div>
 
 <script>
-  let scenes = [];
-  let current = 0;
+  let stories = [];       // [{slug, title}, ...] from assets/stories/index.json
+  let storyIdx = 0;       // which story is currently loaded
+  let scenes = [];        // scenes of the currently loaded story
+  let current = 0;        // which scene within that story
   let timer = null;
   let ended = false;
 
@@ -245,11 +247,10 @@
     // freeze on the last scene's image rather than clearing the frame —
     // old films end on the final shot, not a blank screen
     caption.textContent = 'The End';
-    nextBtn.style.display = 'none';
     replayBtn.style.display = 'inline-block';
   }
 
-  function advance(){
+  function advanceScene(){
     if(current + 1 >= scenes.length){
       showEnd();
       return;
@@ -259,39 +260,62 @@
     scheduleNext();
   }
 
+  function scheduleNext(){
+    clearTimeout(timer);
+    if(ended) return;
+    timer = setTimeout(advanceScene, scenes[current].duration_ms || 2500);
+  }
+
+  function loadStory(idx){
+    storyIdx = ((idx % stories.length) + stories.length) % stories.length;
+    const entry = stories[storyIdx];
+    ended = false;
+    clearTimeout(timer);
+    replayBtn.style.display = 'none';
+
+    fetch(`assets/stories/${entry.slug}/manifest.json`)
+      .then(r => r.json())
+      .then(data => {
+        titleEl.textContent = data.title || 'Cat Stories 🐾';
+        scenes = data.scenes;
+        current = 0;
+        progress.innerHTML = '';
+        scenes.forEach(() => {
+          const dot = document.createElement('div');
+          dot.className = 'dot';
+          progress.appendChild(dot);
+        });
+        render();
+        scheduleNext();
+      })
+      .catch(() => {
+        caption.textContent = 'Could not load this story.';
+      });
+  }
+
   function replay(){
     ended = false;
     current = 0;
     replayBtn.style.display = 'none';
-    nextBtn.style.display = 'inline-block';
     render();
     scheduleNext();
   }
 
-  function scheduleNext(){
-    clearTimeout(timer);
-    if(ended) return;
-    timer = setTimeout(advance, scenes[current].duration_ms || 2500);
-  }
-
-  nextBtn.addEventListener('click', () => { advance(); });
+  nextBtn.addEventListener('click', () => { loadStory(storyIdx + 1); });
   replayBtn.addEventListener('click', () => { replay(); });
 
-  fetch('manifest.json')
+  fetch('assets/stories/index.json')
     .then(r => r.json())
-    .then(data => {
-      titleEl.textContent = data.title || 'Cat Stories 🐾';
-      scenes = data.scenes;
-      scenes.forEach(() => {
-        const dot = document.createElement('div');
-        dot.className = 'dot';
-        progress.appendChild(dot);
-      });
-      render();
-      scheduleNext();
+    .then(list => {
+      stories = list;
+      if(!stories.length){
+        caption.textContent = "No stories found yet — run the pipeline scripts first, then reload.";
+        return;
+      }
+      loadStory(stories.length - 1); // start with the most recently generated story
     })
     .catch(() => {
-      caption.textContent = "No story found yet — run the pipeline scripts first, then reload.";
+      caption.textContent = "No stories found yet — run the pipeline scripts first, then reload.";
     });
 </script>
 </body>
