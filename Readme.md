@@ -66,18 +66,6 @@ python 03_download_gifs.py
 Then open `stories.html` directly in your browser (or serve the folder
 locally) to watch the finished story.
 
-## Ideas for extending it (once the basic pipeline works)
-
-- **Add a Critic step**: after step 2, make another Groq API call that
-  looks at each candidate's title and picks the one that best matches the
-  caption, instead of always taking the first result. This turns the
-  pipeline into a proper Retriever → Critic loop.
-- **Regenerate a single scene**: write a small script that re-runs steps
-  2–3 for just one scene ID, so you can swap out a gif you don't like
-  without rebuilding the whole story.
-- **Multiple stories**: instead of one `manifest.json`, generate several
-  and add a picker on `stories.html` to choose between them.
-
 ## Deploying
 
 Same flow as the `cat-break` repo — `git init`, commit, push to a new
