@@ -218,6 +218,7 @@ if __name__ == "__main__":
         manifest["scenes"].append({
             "id": scene["id"],
             "caption": scene["caption"],
+            "mood_keyword": scene["mood_keyword"],   # shown as a small pill in the viewer
             "duration_ms": scene["duration_ms"],
             "src": f"assets/stories/{slug}/{filename}",   # relative path stories.html will use
             "source_credit": chosen.get("giphy_page"),

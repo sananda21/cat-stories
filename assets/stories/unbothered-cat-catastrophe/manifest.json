@@ -6,42 +6,48 @@
       "caption": "When the bowl decides to go rogue.",
       "duration_ms": 2500,
       "src": "assets/stories/unbothered-cat-catastrophe/scene_1.gif",
-      "source_credit": "https://giphy.com/gifs/cat-concerned-blank-m22Lj3VfcwDNvqc2Rd"
+      "source_credit": "https://giphy.com/gifs/cat-concerned-blank-m22Lj3VfcwDNvqc2Rd",
+      "mood_keyword": "cat deadpan stare"
     },
     {
       "id": 2,
       "caption": "Just another puddle on the floor.",
       "duration_ms": 2200,
       "src": "assets/stories/unbothered-cat-catastrophe/scene_2.gif",
-      "source_credit": "https://giphy.com/gifs/orange-cat-cool-chill-19cjmkvaLcPSokKgX2"
+      "source_credit": "https://giphy.com/gifs/orange-cat-cool-chill-19cjmkvaLcPSokKgX2",
+      "mood_keyword": "cat nonchalant stride"
     },
     {
       "id": 3,
       "caption": "Nature's confetti, no big deal.",
       "duration_ms": 2600,
       "src": "assets/stories/unbothered-cat-catastrophe/scene_3.gif",
-      "source_credit": "https://giphy.com/gifs/cute-cat-judging-you-indifferent-fYfZtkIPRBP6zpn4IC"
+      "source_credit": "https://giphy.com/gifs/cute-cat-judging-you-indifferent-fYfZtkIPRBP6zpn4IC",
+      "mood_keyword": "cat indifferent gaze"
     },
     {
       "id": 4,
       "caption": "Shattered? It's just a new d\u00e9cor.",
       "duration_ms": 2400,
       "src": "assets/stories/unbothered-cat-catastrophe/scene_4.gif",
-      "source_credit": "https://giphy.com/gifs/RespectiveCollective-cute-cat-sitting-bubucatcar-x3Y2FMbk7BLW5n0dtE"
+      "source_credit": "https://giphy.com/gifs/RespectiveCollective-cute-cat-sitting-bubucatcar-x3Y2FMbk7BLW5n0dtE",
+      "mood_keyword": "cat casual sit"
     },
     {
       "id": 5,
       "caption": "Alarm? Must be the humans' drama.",
       "duration_ms": 2800,
       "src": "assets/stories/unbothered-cat-catastrophe/scene_5.gif",
-      "source_credit": "https://giphy.com/gifs/cat-cats-annoyed-jreRgQrkwuXjvJXOd6"
+      "source_credit": "https://giphy.com/gifs/cat-cats-annoyed-jreRgQrkwuXjvJXOd6",
+      "mood_keyword": "cat flick ear"
     },
     {
       "id": 6,
       "caption": "Deadpan exit, world intact. I survived the apocalypse.",
       "duration_ms": 3000,
       "src": "assets/stories/unbothered-cat-catastrophe/scene_6.gif",
-      "source_credit": "https://giphy.com/gifs/cat-walk-box-2zlSwREmLmiQw"
+      "source_credit": "https://giphy.com/gifs/cat-walk-box-2zlSwREmLmiQw",
+      "mood_keyword": "cat swagger walk"
     }
   ]
 }
