@@ -85,8 +85,9 @@ def search_giphy(query: str, limit: int = CANDIDATES_PER_SCENE) -> list[dict]:
             "id": item.get("id"),
             "title": title,
             "rating": item.get("rating"),
-            "url": original.get("url"),          # full-resolution gif, what we'll download
-            "preview_url": preview.get("url"),    # small preview, handy for eyeballing choices
+            "url": original.get("url"),          # full-resolution gif — kept for reference/preview only
+            "mp4_url": original.get("mp4"),       # what actually gets downloaded — a fraction of the gif's size, and real video means real pause/play in the browser
+            "preview_url": preview.get("url"),    # small gif, used only for visually eyeballing candidates
             "giphy_page": item.get("url"),
         })
         if len(candidates) >= limit:

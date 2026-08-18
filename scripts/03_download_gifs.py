@@ -153,7 +153,7 @@ def critic_pick_candidate(caption: str, mood_keyword: str, candidates: list[dict
     return first_real_cat(candidates)
 
 
-def download_gif(url: str, dest_path: str) -> None:
+def download_file(url: str, dest_path: str) -> None:
     resp = requests.get(url, stream=True, timeout=20)
     resp.raise_for_status()
     with open(dest_path, "wb") as f:
@@ -208,11 +208,17 @@ if __name__ == "__main__":
             print(f"Scene {scene['id']}: no usable candidate found, skipping.")
             continue
 
-        filename = f"scene_{scene['id']}.gif"
+        # Prefer the mp4 rendition Giphy already generates for every gif — a
+        # fraction of the gif's file size, and a real <video> in the browser
+        # gets actual pause/play, unlike an animated <img> gif. Fall back to
+        # the gif itself on the rare candidate missing an mp4 rendition.
+        source_url = chosen.get("mp4_url") or chosen["url"]
+        ext = "mp4" if chosen.get("mp4_url") else "gif"
+        filename = f"scene_{scene['id']}.{ext}"
         dest_path = os.path.join(story_dir, filename)
 
-        print(f"Scene {scene['id']}: downloading {chosen['title'] or chosen['id']!r} ...")
-        download_gif(chosen["url"], dest_path)
+        print(f"Scene {scene['id']}: downloading {chosen['title'] or chosen['id']!r} ({ext}) ...")
+        download_file(source_url, dest_path)
         print(f"  -> saved to assets/stories/{slug}/{filename}")
 
         manifest["scenes"].append({

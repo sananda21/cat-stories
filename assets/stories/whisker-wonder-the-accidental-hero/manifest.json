@@ -5,7 +5,7 @@
       "id": 1,
       "caption": "Found a cape in the dryer, now it's a hero?",
       "duration_ms": 2400,
-      "src": "assets/stories/whisker-wonder-the-accidental-hero/scene_1.gif",
+      "src": "assets/stories/whisker-wonder-the-accidental-hero/scene_1.mp4",
       "source_credit": "https://giphy.com/gifs/surprise-curiosity-thenseven-ffOGmU3KipKPWY9MLW",
       "mood_keyword": "cat confused"
     },
@@ -13,7 +13,7 @@
       "id": 2,
       "caption": "A clumsy tumble saves the jewelry store.",
       "duration_ms": 2600,
-      "src": "assets/stories/whisker-wonder-the-accidental-hero/scene_2.gif",
+      "src": "assets/stories/whisker-wonder-the-accidental-hero/scene_2.mp4",
       "source_credit": "https://giphy.com/gifs/rebekahkhuber-cat-rolling-4LTGEdPBPjA10eKu1Dby",
       "mood_keyword": "cat tumbling"
     },
@@ -21,7 +21,7 @@
       "id": 3,
       "caption": "Meow that echoes like a battle cry.",
       "duration_ms": 2100,
-      "src": "assets/stories/whisker-wonder-the-accidental-hero/scene_3.gif",
+      "src": "assets/stories/whisker-wonder-the-accidental-hero/scene_3.mp4",
       "source_credit": "https://giphy.com/gifs/catty-imazz-boniii-h6d7XD7QXuY753M2nB",
       "mood_keyword": "cat meowing loudly"
     },
@@ -29,7 +29,7 @@
       "id": 4,
       "caption": "Rides a bike like a pro, no training needed.",
       "duration_ms": 3000,
-      "src": "assets/stories/whisker-wonder-the-accidental-hero/scene_4.gif",
+      "src": "assets/stories/whisker-wonder-the-accidental-hero/scene_4.mp4",
       "source_credit": "https://giphy.com/gifs/cat-roomba-ride-h6AMD4GXFxO2k",
       "mood_keyword": "cat riding bike"
     },
@@ -37,7 +37,7 @@
       "id": 5,
       "caption": "Laser beam becomes makeshift grappling hook.",
       "duration_ms": 2300,
-      "src": "assets/stories/whisker-wonder-the-accidental-hero/scene_5.gif",
+      "src": "assets/stories/whisker-wonder-the-accidental-hero/scene_5.mp4",
       "source_credit": "https://giphy.com/gifs/cat-laser-alx-aRjH97A7rK74c",
       "mood_keyword": "cat laser aiming"
     },
@@ -45,7 +45,7 @@
       "id": 6,
       "caption": "Back to nap time, cape folded.",
       "duration_ms": 2500,
-      "src": "assets/stories/whisker-wonder-the-accidental-hero/scene_6.gif",
+      "src": "assets/stories/whisker-wonder-the-accidental-hero/scene_6.mp4",
       "source_credit": "https://giphy.com/gifs/nap-GxQABXQhII7cY",
       "mood_keyword": "cat sleeping curled"
     }
