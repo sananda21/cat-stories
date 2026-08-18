@@ -245,6 +245,7 @@
   let sceneDurationMs = 2500;
   let playStartTs = 0;
   let rafId = null;
+  let videoRevealFallback = null;
 
   const titleEl = document.getElementById('title');
   const progress = document.getElementById('progress');
@@ -457,15 +458,28 @@
       frameImg.style.display = 'none';
       frameVideo.style.display = 'block';
       frameVideo.pause();
-      frameVideo.oncanplaythrough = null;
-      frameVideo.src = scene.src;
-      frameVideo.load();
-      frameVideo.oncanplaythrough = () => {
-        frameVideo.oncanplaythrough = null;
+      frameVideo.onloadeddata = null;
+
+      let revealedVideo = false;
+      const revealVideo = () => {
+        if(revealedVideo) return;
+        revealedVideo = true;
+        clearTimeout(videoRevealFallback);
         frameVideo.style.opacity = 1;
         if(!isPaused) frameVideo.play().catch(() => {});
         reveal();
       };
+      // loadeddata (first frame decoded) is far more reliably fired across
+      // browsers than canplaythrough, which can just never fire for some
+      // files/connections and used to leave the frame stuck invisible. A
+      // timeout fallback means a scene can never get permanently stuck black
+      // even if every media event misbehaves.
+      frameVideo.onloadeddata = revealVideo;
+      clearTimeout(videoRevealFallback);
+      videoRevealFallback = setTimeout(revealVideo, 2500);
+
+      frameVideo.src = scene.src;
+      frameVideo.load();
     } else {
       frameVideo.style.display = 'none';
       frameImg.style.display = 'block';
