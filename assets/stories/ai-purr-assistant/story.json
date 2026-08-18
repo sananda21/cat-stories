@@ -1,0 +1,41 @@
+{
+  "title": "AI\u2011purr Assistant",
+  "scenes": [
+    {
+      "id": 1,
+      "caption": "When the cat finds an AI that writes emails.",
+      "mood_keyword": "cat startled",
+      "duration_ms": 2400
+    },
+    {
+      "id": 2,
+      "caption": "AI suggests purr\u2011fect subject lines.",
+      "mood_keyword": "cat typing",
+      "duration_ms": 2600
+    },
+    {
+      "id": 3,
+      "caption": "AI condenses the mouse chase report.",
+      "mood_keyword": "cat confused",
+      "duration_ms": 2300
+    },
+    {
+      "id": 4,
+      "caption": "Pitching the new 'Catnip Forecast' with AI slides.",
+      "mood_keyword": "cat presenting",
+      "duration_ms": 2800
+    },
+    {
+      "id": 5,
+      "caption": "AI rewards with treat token.",
+      "mood_keyword": "cat delighted",
+      "duration_ms": 2100
+    },
+    {
+      "id": 6,
+      "caption": "After a hard day's work, cat powers down the AI.",
+      "mood_keyword": "cat sleeping",
+      "duration_ms": 3000
+    }
+  ]
+}

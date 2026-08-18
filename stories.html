@@ -20,16 +20,37 @@
   *{ box-sizing: border-box; }
   html, body{ margin: 0; min-height: 100vh; }
   body{
-    background:
-      radial-gradient(circle at 15% 10%, rgba(49,46,129,0.55), transparent 45%),
-      radial-gradient(circle at 88% 18%, rgba(245,158,11,0.14), transparent 42%),
-      radial-gradient(circle at 50% 108%, rgba(49,46,129,0.45), transparent 55%),
-      var(--bg-deep);
+    background: var(--bg-deep);
     color: var(--text-main);
     font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  /* Two stacked full-viewport gradient layers, crossfaded whenever the
+     scene's mood changes — see classifyMood()/applyMoodTheme() below. */
+  .mood-bg{
+    position: fixed; inset: 0; z-index: 0;
+    opacity: 0; transition: opacity 1.1s ease;
+    pointer-events: none;
+  }
+  .mood-bg.active{ opacity: 1; }
+
+  .page{
+    position: relative; z-index: 1;
     display: flex; flex-direction: column; align-items: center;
     padding: 56px 20px 64px;
   }
+
+  .sound-toggle{
+    position: fixed; top: 20px; right: 20px; z-index: 2;
+    width: 38px; height: 38px; border-radius: 50%;
+    background: rgba(255,255,255,0.08); backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.14);
+    color: var(--text-main); font-size: 1rem;
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer; transition: transform 0.2s ease, background 0.2s ease;
+  }
+  .sound-toggle:hover{ background: rgba(255,255,255,0.16); transform: scale(1.06); }
+  .sound-toggle:focus-visible{ outline: 2px solid var(--accent); outline-offset: 2px; }
 
   .header{ text-align: center; margin-bottom: 28px; }
   h1#title{
@@ -59,6 +80,7 @@
   .media{
     position: relative; width: 100%; aspect-ratio: 16 / 9;
     border-radius: 14px; overflow: hidden; background: #05070d;
+    cursor: pointer;
   }
   .shimmer{
     position: absolute; inset: 0;
@@ -72,39 +94,40 @@
     opacity: 0; transition: opacity 0.35s ease;
   }
 
-  .nav-btn{
-    position: absolute; top: 50%; transform: translateY(-50%);
-    width: 42px; height: 42px; border-radius: 50%;
-    background: rgba(255,255,255,0.08); backdrop-filter: blur(10px);
-    border: 1px solid rgba(255,255,255,0.14);
-    color: var(--text-main); font-size: 1.3rem; line-height: 1;
+  .pause-overlay{
+    position: absolute; inset: 0;
+    background: rgba(0,0,0,0.35);
     display: flex; align-items: center; justify-content: center;
-    cursor: pointer; transition: transform 0.2s ease, background 0.2s ease;
+    opacity: 0; pointer-events: none;
+    transition: opacity 0.2s ease;
   }
-  .nav-btn:hover{ background: rgba(255,255,255,0.16); transform: translateY(-52%) scale(1.05); }
-  .nav-btn:active{ transform: translateY(-48%) scale(0.97); }
-  .nav-btn:focus-visible{ outline: 2px solid var(--accent); outline-offset: 2px; }
-  .nav-btn.prev{ left: 10px; }
-  .nav-btn.next{ right: 10px; }
+  .pause-overlay.visible{ opacity: 1; }
+  .pause-icon{
+    width: 56px; height: 56px; border-radius: 50%;
+    background: rgba(255,255,255,0.14); backdrop-filter: blur(8px);
+    border: 1px solid rgba(255,255,255,0.25);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.3rem; color: var(--text-main); padding-left: 4px;
+  }
 
   .caption-block{ margin-top: 18px; padding: 0 4px; }
-  .mood-pill{
-    display: inline-block; font-size: 0.68rem; letter-spacing: 0.06em; text-transform: uppercase;
-    color: var(--accent); background: rgba(245,158,11,0.12);
-    border: 1px solid rgba(245,158,11,0.3); border-radius: 999px;
-    padding: 4px 12px; margin-bottom: 10px;
-  }
   .caption{
     font-family: 'Fraunces', serif; font-weight: 500; font-style: italic;
     font-size: clamp(1.15rem, 3vw, 1.25rem); line-height: 1.6; margin: 0;
     color: var(--text-main); min-height: 1.6em;
   }
 
-  .kbd-hint{ margin-top: 18px; font-size: 0.76rem; color: var(--text-muted); }
-  .kbd-hint kbd{
-    background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15);
-    border-radius: 5px; padding: 1px 7px; font-family: inherit;
+  .next-story-btn{
+    margin-top: 20px;
+    font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 600; font-size: 0.85rem;
+    color: var(--text-main); background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.14); border-radius: 999px;
+    padding: 11px 24px; cursor: pointer;
+    transition: transform 0.2s ease, background 0.2s ease;
   }
+  .next-story-btn:hover{ background: rgba(255,255,255,0.16); transform: translateY(-2px); }
+  .next-story-btn:active{ transform: translateY(0); }
+  .next-story-btn:focus-visible{ outline: 2px solid var(--accent); outline-offset: 2px; }
 
   .giphy-credit{
     margin-top: 22px; display: flex; align-items: center; gap: 6px;
@@ -115,40 +138,54 @@
 </head>
 <body>
 
-<div class="header">
-  <h1 id="title">Cat Stories 🐾</h1>
-  <p class="credit-line">stories written by an LLM · gifs from GIPHY</p>
-</div>
+<div class="mood-bg active" id="moodBgA" style="background:
+  radial-gradient(circle at 15% 10%, rgba(49,46,129,0.55), transparent 45%),
+  radial-gradient(circle at 88% 18%, rgba(245,158,11,0.14), transparent 42%),
+  radial-gradient(circle at 50% 108%, rgba(49,46,129,0.45), transparent 55%);"></div>
+<div class="mood-bg" id="moodBgB"></div>
 
-<div class="story-card">
-  <div class="progress-bars" id="progress"></div>
+<button class="sound-toggle" id="soundToggle" aria-label="Toggle sound effects" title="Toggle sound effects">🔊</button>
 
-  <div class="media" id="media">
-    <div class="shimmer" id="shimmer"></div>
-    <img id="frameImg" alt="">
+<div class="page">
+  <div class="header">
+    <h1 id="title">Cat Stories 🐾</h1>
+    <p class="credit-line">stories written by an LLM · gifs from GIPHY</p>
   </div>
 
-  <button class="nav-btn prev" id="prevBtn" aria-label="Previous scene">‹</button>
-  <button class="nav-btn next" id="nextBtn" aria-label="Next scene">›</button>
+  <div class="story-card">
+    <div class="progress-bars" id="progress"></div>
 
-  <div class="caption-block">
-    <span class="mood-pill" id="moodPill" style="display:none;"></span>
-    <p class="caption" id="caption"></p>
+    <div class="media" id="media">
+      <div class="shimmer" id="shimmer"></div>
+      <img id="frameImg" alt="">
+      <div class="pause-overlay" id="pauseOverlay">
+        <div class="pause-icon" id="pauseIcon">▶</div>
+      </div>
+    </div>
+
+    <div class="caption-block">
+      <p class="caption" id="caption"></p>
+    </div>
   </div>
+
+  <button class="next-story-btn" id="nextStoryBtn">Next Story →</button>
+
+  <a class="giphy-credit" href="https://giphy.com" target="_blank" rel="noopener">
+    Gifs powered by <strong>GIPHY</strong>
+  </a>
 </div>
-
-<p class="kbd-hint">use <kbd>←</kbd> / <kbd>→</kbd> to navigate</p>
-
-<a class="giphy-credit" href="https://giphy.com" target="_blank" rel="noopener">
-  Gifs powered by <strong>GIPHY</strong>
-</a>
 
 <script>
   let stories = [];       // [{slug, title}, ...] from assets/stories/index.json
   let storyIdx = 0;       // which story is currently loaded
   let scenes = [];        // scenes of the currently loaded story
   let current = 0;        // which scene within that story
-  let timer = null;
+
+  let isPaused = false;
+  let sceneElapsedMs = 0;     // how far into the current scene we are, kept across pause/resume
+  let sceneDurationMs = 2500;
+  let playStartTs = 0;
+  let rafId = null;
 
   const titleEl = document.getElementById('title');
   const progress = document.getElementById('progress');
@@ -156,9 +193,116 @@
   const shimmer = document.getElementById('shimmer');
   const frameImg = document.getElementById('frameImg');
   const caption = document.getElementById('caption');
-  const moodPill = document.getElementById('moodPill');
-  const prevBtn = document.getElementById('prevBtn');
-  const nextBtn = document.getElementById('nextBtn');
+  const pauseOverlay = document.getElementById('pauseOverlay');
+  const nextStoryBtn = document.getElementById('nextStoryBtn');
+  const soundToggle = document.getElementById('soundToggle');
+
+  // ---------------------------------------------------------------------
+  // MOOD THEMING: classify the scene's mood_keyword into a rough emotional
+  // bucket, each mapped to both a background glow color and a sound cue.
+  // First matching rule wins; nothing matching falls back to the neutral
+  // indigo/amber theme this page started with.
+  // ---------------------------------------------------------------------
+  const MOOD_RULES = [
+    { test: /happy|delight|joy|excite|sunny|smile|playful|purr|content|love|treat|pleased/i,
+      a: 'rgba(245,158,11,0.5)', b: 'rgba(244,63,94,0.18)', sound: 'happy' },
+    { test: /stealth|sneak|epic|heroic|intense|dramatic|leap|battle|confident|swagger|mission|assemble|presenting|proud/i,
+      a: 'rgba(124,58,237,0.55)', b: 'rgba(99,102,241,0.25)', sound: 'epic' },
+    { test: /startl|shock|scared|fear|jump|alarm|confus|surpris/i,
+      a: 'rgba(239,68,68,0.45)', b: 'rgba(249,115,22,0.2)', sound: 'alert' },
+    { test: /sleep|nap|curled|rest|calm|chill|cozy|tired/i,
+      a: 'rgba(20,184,166,0.4)', b: 'rgba(56,189,248,0.2)', sound: 'calm' },
+  ];
+  const DEFAULT_THEME = { a: 'rgba(49,46,129,0.55)', b: 'rgba(245,158,11,0.14)', sound: 'neutral' };
+
+  function classifyMood(moodKeyword){
+    if(!moodKeyword) return DEFAULT_THEME;
+    for(const rule of MOOD_RULES){
+      if(rule.test.test(moodKeyword)) return rule;
+    }
+    return DEFAULT_THEME;
+  }
+
+  let activeMoodLayer = 'A';
+  function applyMoodTheme(theme){
+    const current = document.getElementById('moodBg' + activeMoodLayer);
+    const nextLayer = activeMoodLayer === 'A' ? 'B' : 'A';
+    const next = document.getElementById('moodBg' + nextLayer);
+    next.style.background =
+      `radial-gradient(circle at 15% 10%, ${theme.a}, transparent 45%),` +
+      `radial-gradient(circle at 88% 18%, ${theme.b}, transparent 42%),` +
+      `radial-gradient(circle at 50% 108%, ${theme.a}, transparent 55%)`;
+    next.classList.add('active');
+    current.classList.remove('active');
+    activeMoodLayer = nextLayer;
+  }
+
+  // ---------------------------------------------------------------------
+  // SOUND: tiny 8-bit-style cues synthesized with the Web Audio API — no
+  // MP3 files, so the site stays fully self-contained. Browsers block
+  // audio until a real user gesture happens, so the AudioContext is only
+  // created/resumed inside click handlers (see ensureAudio() call sites
+  // below); the very first automatic scene on page load will play silently
+  // until the first click, then sound works normally from there on.
+  // ---------------------------------------------------------------------
+  let audioCtx = null;
+  let soundEnabled = true;
+
+  function ensureAudio(){
+    if(!audioCtx){
+      const Ctx = window.AudioContext || window.webkitAudioContext;
+      if(!Ctx) return;
+      audioCtx = new Ctx();
+    }
+    if(audioCtx.state === 'suspended') audioCtx.resume();
+  }
+
+  function blip({ freqStart, freqEnd, duration, type = 'square', gain = 0.15, delay = 0 }){
+    if(!audioCtx) return;
+    const t0 = audioCtx.currentTime + delay;
+    const osc = audioCtx.createOscillator();
+    const g = audioCtx.createGain();
+    osc.type = type;
+    osc.frequency.setValueAtTime(freqStart, t0);
+    osc.frequency.linearRampToValueAtTime(freqEnd, t0 + duration);
+    g.gain.setValueAtTime(0, t0);
+    g.gain.linearRampToValueAtTime(gain, t0 + 0.01);
+    g.gain.exponentialRampToValueAtTime(0.001, t0 + duration);
+    osc.connect(g).connect(audioCtx.destination);
+    osc.start(t0);
+    osc.stop(t0 + duration + 0.02);
+  }
+
+  function playMeow(){
+    blip({ freqStart: 600, freqEnd: 900, duration: 0.09, type: 'triangle' });
+    blip({ freqStart: 900, freqEnd: 500, duration: 0.14, type: 'triangle', delay: 0.09 });
+  }
+  function playJump(){
+    blip({ freqStart: 220, freqEnd: 880, duration: 0.12, type: 'square', gain: 0.13 });
+  }
+  function playSuspense(){
+    blip({ freqStart: 140, freqEnd: 110, duration: 0.5, type: 'sawtooth', gain: 0.08 });
+    blip({ freqStart: 150, freqEnd: 118, duration: 0.5, type: 'sawtooth', gain: 0.05, delay: 0.05 });
+  }
+  function playVictory(){
+    [523.25, 659.25, 783.99, 1046.5].forEach((f, i) =>
+      blip({ freqStart: f, freqEnd: f, duration: 0.14, type: 'square', gain: 0.12, delay: i * 0.1 }));
+  }
+
+  function playMoodSound(category){
+    if(!soundEnabled || !audioCtx) return;
+    if(category === 'alert') playJump();
+    else if(category === 'epic') playSuspense();
+    else if(category === 'happy') playVictory();
+    else playMeow();
+  }
+
+  soundToggle.addEventListener('click', () => {
+    ensureAudio();
+    soundEnabled = !soundEnabled;
+    soundToggle.textContent = soundEnabled ? '🔊' : '🔇';
+    if(soundEnabled) playMeow();
+  });
 
   function buildProgressBars(){
     progress.innerHTML = '';
@@ -172,23 +316,50 @@
     });
   }
 
-  function updateProgressBars(durationMs){
-    const fills = [...progress.querySelectorAll('.seg-fill')];
-    fills.forEach((fill, i) => {
+  function setSegWidth(i, pct){
+    const fills = progress.children;
+    if(fills[i]){
+      const fill = fills[i].firstElementChild;
       fill.style.transition = 'none';
-      fill.style.width = i < current ? '100%' : '0%';
-    });
-    if(fills[current]){
-      const activeFill = fills[current];
-      // eslint-disable-next-line no-unused-expressions
-      activeFill.offsetWidth; // force reflow so the 0% width is painted before animating
-      activeFill.style.transition = `width ${durationMs}ms linear`;
-      activeFill.style.width = '100%';
+      fill.style.width = pct + '%';
     }
   }
 
-  function renderScene(){
+  // requestAnimationFrame loop driving both the progress-bar fill and scene
+  // auto-advance — pausable/resumable because it just reads elapsed time,
+  // unlike a plain setTimeout + CSS transition pair.
+  function tick(){
+    if(isPaused) return;
+    const elapsed = performance.now() - playStartTs;
+    sceneElapsedMs = elapsed;
+    setSegWidth(current, Math.min(100, (elapsed / sceneDurationMs) * 100));
+
+    if(elapsed >= sceneDurationMs){
+      onSceneComplete();
+      return;
+    }
+    rafId = requestAnimationFrame(tick);
+  }
+
+  function startTicking(){
+    cancelAnimationFrame(rafId);
+    playStartTs = performance.now() - sceneElapsedMs;
+    rafId = requestAnimationFrame(tick);
+  }
+
+  function onSceneComplete(){
+    if(current + 1 < scenes.length){
+      current += 1;
+      loadScene();
+    }
+    // else: last scene of the story — stop here. No auto-continue into
+    // another story; that only happens via the Next Story button.
+  }
+
+  function loadScene(){
+    sceneElapsedMs = 0;
     const scene = scenes[current];
+    sceneDurationMs = scene.duration_ms || 2500;
 
     frameImg.style.opacity = 0;
     shimmer.style.display = 'block';
@@ -204,67 +375,54 @@
     preload.src = scene.src;
 
     caption.textContent = scene.caption;
-    if(scene.mood_keyword){
-      moodPill.textContent = scene.mood_keyword;
-      moodPill.style.display = 'inline-block';
-    } else {
-      moodPill.style.display = 'none';
-    }
 
-    updateProgressBars(scene.duration_ms || 2500);
+    const theme = classifyMood(scene.mood_keyword);
+    applyMoodTheme(theme);
+    playMoodSound(theme.sound);
+
+    [...progress.children].forEach((seg, i) => {
+      const fill = seg.firstElementChild;
+      fill.style.transition = 'none';
+      fill.style.width = i < current ? '100%' : '0%';
+    });
+
+    if(!isPaused) startTicking();
   }
 
-  function goNext(){
-    if(current + 1 < scenes.length){
-      current += 1;
-      renderScene();
-      scheduleAutoAdvance();
+  function setPaused(paused){
+    isPaused = paused;
+    if(paused){
+      cancelAnimationFrame(rafId);
+      pauseOverlay.classList.add('visible');
     } else {
-      loadStory(storyIdx + 1, 'first');
-    }
-  }
-
-  function goPrev(){
-    if(current - 1 >= 0){
-      current -= 1;
-      renderScene();
-      scheduleAutoAdvance();
-    } else {
-      loadStory(storyIdx - 1, 'last');
+      pauseOverlay.classList.remove('visible');
+      startTicking();
     }
   }
 
-  function scheduleAutoAdvance(){
-    clearTimeout(timer);
-    timer = setTimeout(goNext, scenes[current].duration_ms || 2500);
-  }
-
-  function loadStory(idx, startAt){
+  function loadStory(idx){
     storyIdx = ((idx % stories.length) + stories.length) % stories.length;
     const entry = stories[storyIdx];
-    clearTimeout(timer);
+    cancelAnimationFrame(rafId);
+    isPaused = false;
+    pauseOverlay.classList.remove('visible');
 
     fetch(`assets/stories/${entry.slug}/manifest.json`)
       .then(r => r.json())
       .then(data => {
         titleEl.textContent = data.title || 'Cat Stories 🐾';
         scenes = data.scenes;
-        current = startAt === 'last' ? scenes.length - 1 : 0;
+        current = 0;
         buildProgressBars();
-        renderScene();
-        scheduleAutoAdvance();
+        loadScene();
       })
       .catch(() => {
         caption.textContent = 'Could not load this story.';
       });
   }
 
-  prevBtn.addEventListener('click', () => { goPrev(); });
-  nextBtn.addEventListener('click', () => { goNext(); });
-  document.addEventListener('keydown', (e) => {
-    if(e.key === 'ArrowRight'){ goNext(); }
-    if(e.key === 'ArrowLeft'){ goPrev(); }
-  });
+  media.addEventListener('click', () => { ensureAudio(); setPaused(!isPaused); });
+  nextStoryBtn.addEventListener('click', () => { ensureAudio(); loadStory(storyIdx + 1); });
 
   fetch('assets/stories/index.json')
     .then(r => r.json())
@@ -274,7 +432,7 @@
         caption.textContent = "No stories found yet — run the pipeline scripts first, then reload.";
         return;
       }
-      loadStory(stories.length - 1, 'first'); // start with the most recently generated story
+      loadStory(stories.length - 1); // start with the most recently generated story
     })
     .catch(() => {
       caption.textContent = "No stories found yet — run the pipeline scripts first, then reload.";
